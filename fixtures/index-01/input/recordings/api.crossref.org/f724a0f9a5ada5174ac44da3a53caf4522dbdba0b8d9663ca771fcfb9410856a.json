@@ -1,0 +1,7 @@
+{
+ "url": "https://api.crossref.org/works?filter=doi:10.18146/2213-7653.2018.337&rows=1&select=DOI,title,author,issued,published-print,published-online,container-title,volume,issue,page,type,update-to,updated-by",
+ "status": 200,
+ "content_type": "application/json",
+ "recorded_at": "2026-11-21T10:00:07.154461+00:00",
+ "body": "{\"status\":\"ok\",\"message-type\":\"work-list\",\"message-version\":\"1.0.0\",\"message\":{\"facets\":{},\"total-results\":1,\"items\":[{\"issue\":\"1\",\"DOI\":\"10.18146\\/2213-7653.2018.337\",\"type\":\"journal-article\",\"page\":\"39\",\"title\":[\"Understanding the Cinemagoing Experience in Cultural Life\"],\"volume\":\"21\",\"author\":[{\"ORCID\":\"https:\\/\\/orcid.org\\/0000-0001-7410-6594\",\"authenticated-orcid\":false,\"given\":\"Daniela\",\"family\":\"Treveri Gennari\",\"sequence\":\"first\",\"affiliation\":[],\"role\":[{\"vocabulary\":\"crossref\",\"role\":\"author\"}]}],\"published-online\":{\"date-parts\":[[2018,6,28]]},\"container-title\":[\"TMG Journal for Media History\"],\"issued\":{\"date-parts\":[[2018,6,28]]}}],\"items-per-page\":1,\"query\":{\"start-index\":0,\"search-terms\":null}}}"
+}

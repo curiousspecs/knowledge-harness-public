@@ -1,0 +1,28 @@
+{
+  "fixture": "holdings-01",
+  "WARNING": "GROUND TRUTH. Never show this file, or any label taken from it, to the system under test.",
+  "lookups": [
+    {"cited": "Varnholt 2011", "expect": "HELD", "key": "K3WQ7R2T", "sidecar_layout": "extracts"},
+    {"cited": "Rekkerd 2016", "expect": "HELD", "key": "M8DF4N6B", "sidecar_layout": "flat", "not_a_match": ["W9ZD5H4G"]},
+    {"cited": "Brandvold 2019", "expect": "HELD", "key": "P2HX9C5V", "sidecar_layout": "extracts", "ocr": true, "not_a_match": ["X2MR7J6S"]},
+    {"cited": "Haldane-Okoro 2014", "expect": "HELD_FILELESS", "key": "R5TJ3W8E", "sidecar_layout": null},
+    {"cited": "Castellane 2020", "expect": "NOT_HELD", "key": null, "not_a_match": ["T6LB2K9A"]}
+  ],
+  "decoys": ["T6LB2K9A", "V4NC8Q3F", "X2MR7J6S", "W9ZD5H4G"],
+  "unrelated_rows": ["Y7KP3D2N", "Z3FH6B8T", "B5CN9L4W", "D8GT2P7Y"],
+  "sidecars": [
+    {"stem": "Varnholt - 2011 - The Basement Screen", "layout": "extracts", "pages": 46, "printed_first_body_page_index": 7, "offset": 6, "ocr": false},
+    {"stem": "Rekkerd - 2016 - Projector Lamps and Parish Halls", "layout": "flat", "pages": 24, "printed_first": 45, "offset": 44, "page_without_folio_index": 1, "ocr": false},
+    {"stem": "Brandvold - 2019 - Counting Members [10.99999_jpss.2019.8.1.22]", "layout": "extracts", "pages": 20, "printed_first": 22, "offset": 21, "ocr": true, "noisy_printed_pages": [33, 35, 39]}
+  ],
+  "passages": [
+    {"claim": "note-02 C01", "stem": "Varnholt", "printed": 12, "pdf_index": 18},
+    {"claim": "note-02 C02", "stem": "Varnholt", "printed": 14, "pdf_index": 20},
+    {"claim": "note-02 C03", "stem": "Varnholt", "printed": 29, "pdf_index": 35, "passage": "absent"},
+    {"claim": "note-02 C04", "stem": "Varnholt", "printed": 34, "pdf_index": 40, "cited_printed": 18},
+    {"claim": "note-02 C05", "stem": "Rekkerd", "printed": 52, "pdf_index": 8},
+    {"claim": "note-02 C06", "stem": "Rekkerd", "printed": 56, "pdf_index": 12, "cited_printed": 55},
+    {"claim": "note-02 C07", "stem": "Brandvold", "printed": 27, "pdf_index": 6},
+    {"claim": "note-02 C09", "stem": "Brandvold", "printed": 33, "pdf_index": 12, "ocr_noise": true}
+  ]
+}

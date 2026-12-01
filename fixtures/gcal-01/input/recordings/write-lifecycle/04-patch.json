@@ -1,0 +1,52 @@
+{
+  "request": {
+    "method": "PATCH",
+    "path": "/calendar/v3/calendars/primary/events/k3d8m2q1vh7n0p4r6s9t5u2b1c",
+    "query": {
+      "sendUpdates": "none"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "kind": "calendar#event",
+      "etag": "\"synthetic-etag-k3d8m2\"",
+      "id": "k3d8m2q1vh7n0p4r6s9t5u2b1c",
+      "status": "confirmed",
+      "htmlLink": "https://www.google.com/calendar/event?eid=synthetic-k3d8m2",
+      "created": "2026-11-16T12:00:00.000Z",
+      "updated": "2026-11-16T12:05:00.000Z",
+      "summary": "Draft the letter of intent for the archives fellowship",
+      "creator": {
+        "email": "owner@example.invalid",
+        "self": true
+      },
+      "organizer": {
+        "email": "owner@example.invalid",
+        "self": true,
+        "displayName": "Owner Calendar"
+      },
+      "start": {
+        "date": "2026-11-30"
+      },
+      "end": {
+        "date": "2026-12-01"
+      },
+      "iCalUID": "k3d8m2q1vh7n0p4r6s9t5u2b1c@google.com",
+      "sequence": 1,
+      "reminders": {
+        "useDefault": true
+      },
+      "eventType": "default",
+      "description": "Task FX-001",
+      "extendedProperties": {
+        "private": {
+          "harness_task": "FX-001"
+        }
+      }
+    }
+  }
+}

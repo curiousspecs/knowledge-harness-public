@@ -1,0 +1,7 @@
+{
+ "url": "https://api.crossref.org/works?filter=doi:10.18146/tmg.550&rows=1&select=DOI,title,author,issued,published-print,published-online,container-title,volume,issue,page,type,update-to,updated-by",
+ "status": 200,
+ "content_type": "application/json",
+ "recorded_at": "2026-11-21T09:59:58.740027+00:00",
+ "body": "{\"status\":\"ok\",\"message-type\":\"work-list\",\"message-version\":\"1.0.0\",\"message\":{\"facets\":{},\"total-results\":1,\"items\":[{\"issue\":\"2\",\"DOI\":\"10.18146\\/tmg.550\",\"type\":\"journal-article\",\"page\":\"74\",\"title\":[\"On the prospect of writing cinema history from below\"],\"volume\":\"9\",\"author\":[{\"given\":\"Richard\",\"family\":\"Maltby\",\"sequence\":\"first\",\"affiliation\":[],\"role\":[{\"vocabulary\":\"crossref\",\"role\":\"author\"}]}],\"published-online\":{\"date-parts\":[[2006,12,1]]},\"container-title\":[\"TMG Journal for Media History\"],\"issued\":{\"date-parts\":[[2006,12,1]]}}],\"items-per-page\":1,\"query\":{\"start-index\":0,\"search-terms\":null}}}"
+}

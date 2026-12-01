@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/primary/events/evtb02",
+    "query": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "text/html"
+    },
+    "body": "<html>proxy login</html>"
+  }
+}

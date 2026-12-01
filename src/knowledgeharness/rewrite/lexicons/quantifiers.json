@@ -1,0 +1,31 @@
+{
+ "determiners": {
+  "all": 5,
+  "every": 5,
+  "few": 1,
+  "majority": 4,
+  "many": 3,
+  "most": 4,
+  "numerous": 3,
+  "several": 2,
+  "some": 2
+ },
+ "frequency": {
+  "always": 5,
+  "frequently": 3,
+  "generally": 4,
+  "mostly": 4,
+  "occasionally": 2,
+  "often": 3,
+  "rarely": 1,
+  "seldom": 1,
+  "sometimes": 2,
+  "typically": 4,
+  "usually": 4
+ },
+ "restrictors": [
+  "only",
+  "solely",
+  "merely"
+ ]
+}

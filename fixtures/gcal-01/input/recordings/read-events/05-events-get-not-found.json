@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/primary/events/nosuchevent",
+    "query": {}
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "error": {
+        "code": 404,
+        "message": "Not Found",
+        "errors": [
+          {
+            "message": "Not Found",
+            "domain": "global",
+            "reason": "notFound"
+          }
+        ],
+        "status": "NOTFOUND"
+      }
+    }
+  }
+}

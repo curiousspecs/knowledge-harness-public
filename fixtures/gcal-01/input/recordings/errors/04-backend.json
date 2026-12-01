@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/primary/events/evtb02",
+    "query": {}
+  },
+  "response": {
+    "status": 503,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "error": {
+        "code": 503,
+        "message": "Backend Error",
+        "errors": [
+          {
+            "message": "Backend Error",
+            "domain": "global",
+            "reason": "backendError"
+          }
+        ],
+        "status": "BACKENDERROR"
+      }
+    }
+  }
+}

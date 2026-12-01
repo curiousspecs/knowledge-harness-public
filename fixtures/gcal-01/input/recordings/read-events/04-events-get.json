@@ -1,0 +1,46 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/primary/events/evtb02",
+    "query": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "kind": "calendar#event",
+      "etag": "\"synthetic-etag-evtb02\"",
+      "id": "evtb02",
+      "status": "confirmed",
+      "htmlLink": "https://www.google.com/calendar/event?eid=synthetic-evtb02",
+      "created": "2026-10-01T09:00:00.000Z",
+      "updated": "2026-11-10T09:30:00.000Z",
+      "summary": "Panel talk at the small-archives meeting",
+      "creator": {
+        "email": "owner@example.invalid",
+        "self": true
+      },
+      "organizer": {
+        "email": "owner@example.invalid",
+        "self": true,
+        "displayName": "Owner Calendar"
+      },
+      "start": {
+        "dateTime": "2026-11-24T14:00:00-05:00",
+        "timeZone": "America/New_York"
+      },
+      "end": {
+        "dateTime": "2026-11-24T15:00:00-05:00",
+        "timeZone": "America/New_York"
+      },
+      "iCalUID": "evtb02@google.com",
+      "sequence": 0,
+      "reminders": {
+        "useDefault": true
+      },
+      "eventType": "default"
+    }
+  }
+}

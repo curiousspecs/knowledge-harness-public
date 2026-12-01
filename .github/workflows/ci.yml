@@ -1,0 +1,84 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Tesseract (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng tesseract-ocr-ell tesseract-ocr-grc tesseract-ocr-osd
+          tesseract --version
+          tesseract --list-langs
+          echo "KH_REQUIRE_TESSERACT=1" >> "$GITHUB_ENV"
+      - name: Tesseract (Windows)
+        if: runner.os == 'Windows'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          choco install tesseract --no-progress -y
+          $dir = 'C:\Program Files\Tesseract-OCR'
+          foreach ($lang in 'eng', 'ell', 'grc', 'osd') {
+            $file = Join-Path $dir "tessdata\$lang.traineddata"
+            if (-not (Test-Path $file)) {
+              Invoke-WebRequest -Uri "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/$lang.traineddata" -OutFile $file
+            }
+          }
+          & "$dir\tesseract.exe" --version
+          & "$dir\tesseract.exe" --list-langs
+      - name: ffmpeg (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get install -y ffmpeg
+          ffmpeg -version | head -1
+      - name: ffmpeg (Windows)
+        if: runner.os == 'Windows'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          choco install ffmpeg --no-progress -y
+          ffmpeg -version | Select-Object -First 1
+      - name: Install
+        run: uv sync --locked
+      - name: Transcription model (optional group; the model tests skip with a reason if this fails)
+        continue-on-error: true
+        run: |
+          uv sync --locked --group transcribe
+          uv run python -c "from knowledgeharness.ingest.transcribe.model import fetch_model, model_dir; print(fetch_model(model_dir()))"
+        env:
+          KH_MODEL_CACHE: .cache/models
+      - name: Lint
+        run: uv run ruff check .
+      - name: Format
+        run: uv run ruff format --check .
+      - name: Types
+        run: uv run mypy src
+      - name: Tests (includes the secret scan)
+        run: uv run pytest -q
+      - name: OCR engine tests (ran, not skipped, where Tesseract is installed)
+        run: uv run pytest -q -rs tests/test_ocr_i2.py tests/test_ocr_pages.py
+      - name: Transcription tests (ran, not skipped, where ffmpeg and the model are present)
+        run: uv run pytest -q -rs tests/test_tr_media.py tests/test_tr_model.py
+        env:
+          KH_MODEL_CACHE: .cache/models
+      - name: Fixture hashes
+        run: uv run kh fixtures check
+      - name: Record format vectors
+        run: uv run kh records conformance docs/spec/vectors
+      - name: Vendored record store unchanged
+        run: uv run kh records drift

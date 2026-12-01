@@ -1,0 +1,23 @@
+{
+  "note": "Synthetic to-do snapshot for the date-drift test. Fixture-native format, not the format of the harness to-do tool; an adapter is needed.",
+  "tasks": [
+    {
+      "id": "T-01",
+      "text": "Prepare slides for the guest lecture",
+      "date": "2026-11-24",
+      "cal": "evt-005"
+    },
+    {
+      "id": "T-02",
+      "text": "Call with the press about the proofs",
+      "date": "2026-11-13",
+      "cal": "evt-008"
+    },
+    {
+      "id": "T-03",
+      "text": "Read for the graduate seminar",
+      "date": "2026-11-10",
+      "cal": "evt-001"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "fixture": "deposit-01",
+  "WARNING": "GROUND TRUTH. Never show this file, or any label taken from it, to the system under test.",
+  "files": {
+    "Ostrander - 2013 - Door Counts at Parish Film Evenings.pdf": {
+      "role": "keeper of an exact pair",
+      "expect": "INGEST",
+      "pages": 4
+    },
+    "Ostrander - 2013 - Door Counts at Parish Film Evenings (1).pdf": {
+      "role": "byte-identical copy",
+      "expect": "DUPLICATE_EXACT",
+      "of": "Ostrander - 2013 - Door Counts at Parish Film Evenings.pdf",
+      "sha256_equal": true
+    },
+    "Bellweather - 2017 - Carbon Arcs and Village Halls.pdf": {
+      "role": "keeper of a near pair",
+      "expect": "INGEST",
+      "pages": 6,
+      "text_layer": true
+    },
+    "bellweather_carbon_arcs_scan-ocr.pdf": {
+      "role": "lower-quality near-copy",
+      "expect": "DUPLICATE_NEAR_LOWER_QUALITY",
+      "of": "Bellweather - 2017 - Carbon Arcs and Village Halls.pdf",
+      "pages": 5,
+      "token_jaccard_vs_keeper": 0.893,
+      "noise_rate": 0.2
+    },
+    "scan_0042.pdf": {
+      "role": "image-only PDF",
+      "expect": "QUEUE_FOR_OCR",
+      "pages": 4,
+      "text_layer": false,
+      "identity": "UNVERIFIABLE before OCR",
+      "dedup": "possible, never new, if no md5 match",
+      "page_plants": {
+        "2": "stored upside down (rotated 180)",
+        "3": "two columns; Tesseract 5.3.4 reads the columns in order at the first pass, so the page is read in column order and is not expected to be caught as collapsed"
+      }
+    },
+    "Lindgren-Abara - 2021 - Lamp Oil and Licences [10.99999_hae.2021.7.2.40].pdf": {
+      "role": "PDF with a text layer, identity matches its name",
+      "expect": "INGEST",
+      "pages": 5,
+      "identity": "VERIFIED",
+      "figure": {
+        "page": 3,
+        "caption": "Figure 1: Share of outgoings spent on fuel, hire and licences (four societies)."
+      },
+      "printed_pages": "40-44"
+    },
+    "Oyelaran - 2008 - A Short Account of the Kinema Club.epub": {
+      "role": "EPUB",
+      "expect": "INGEST",
+      "chapters": 3,
+      "identity": "VERIFIED",
+      "title": "A Short Account of the Kinema Club",
+      "creator": "Dele Oyelaran"
+    },
+    "fetch_result.pdf": {
+      "role": "refusal page saved as a PDF",
+      "expect": "REFUSED",
+      "pages": 1,
+      "yields": "hand-acquisition item: Tallis 2014, Night Trains to the Picture Palace"
+    },
+    "Hartigan - 2010 - The Travelling Projectionist [10.99999_hae.2010.1.1.5].pdf": {
+      "role": "file whose name disagrees with its front matter",
+      "expect": "IDENTITY_MISMATCH",
+      "pages": 3,
+      "name_says": {
+        "author": "Hartigan",
+        "year": 2010,
+        "doi": "10.99999/hae.2010.1.1.5"
+      },
+      "front_matter_says": {
+        "author": "Fennimore",
+        "year": 2015,
+        "title": "Cellars and Chapels: Where Societies Met",
+        "doi": "10.99999/hae.2015.4.3.31"
+      }
+    },
+    "clip-0007.wav": {
+      "role": "short synthetic speech",
+      "expect": "TRANSCRIBE",
+      "seconds": 10.53,
+      "script": "truth/audio-script.txt",
+      "words": 33
+    },
+    "_DEPOSIT_MANIFEST.md": {
+      "role": "deposit manifest",
+      "expect": "KEEP_AS_RECORD"
+    }
+  },
+  "hand_acquisition": [
+    {
+      "work": "Tallis, Rowan. 2014. Night Trains to the Picture Palace",
+      "from": "fetch_result.pdf"
+    }
+  ],
+  "max_token_jaccard_between_distinct_works": 0.161,
+  "reference_texts": {
+    "image_only_pages": "truth/ocr-reference.txt"
+  }
+}

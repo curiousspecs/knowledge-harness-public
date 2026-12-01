@@ -1,0 +1,15 @@
+{
+ "url": "https://api.zotero.org/groups/30/items/C64IGQ9T",
+ "status": 200,
+ "headers": {
+  "content-type": "application/json",
+  "last-modified-version": "8284799"
+ },
+ "recorded_at": "2026-11-22T07:37:34.262597+00:00",
+ "redacted": [
+  "abstractNote",
+  "createdByUser",
+  "lastModifiedByUser"
+ ],
+ "body": "{\n \"key\": \"C64IGQ9T\",\n \"version\": 8284799,\n \"library\": {\n  \"type\": \"group\",\n  \"id\": 30,\n  \"name\": \"Digital Humanities\",\n  \"links\": {\n   \"alternate\": {\n    \"href\": \"https://www.zotero.org/groups/digital_humanities\",\n    \"type\": \"text/html\"\n   }\n  }\n },\n \"links\": {\n  \"self\": {\n   \"href\": \"https://api.zotero.org/groups/30/items/C64IGQ9T\",\n   \"type\": \"application/json\"\n  },\n  \"alternate\": {\n   \"href\": \"https://www.zotero.org/groups/digital_humanities/items/C64IGQ9T\",\n   \"type\": \"text/html\"\n  }\n },\n \"meta\": {\n  \"creatorSummary\": \"Nowviskie\",\n  \"parsedDate\": \"2013-01-01\",\n  \"numChildren\": 2\n },\n \"data\": {\n  \"key\": \"C64IGQ9T\",\n  \"version\": 8284799,\n  \"itemType\": \"journalArticle\",\n  \"title\": \"Skunks in the Library: A Path to Production for Scholarly R&D\",\n  \"creators\": [\n   {\n    \"creatorType\": \"author\",\n    \"firstName\": \"Bethany\",\n    \"lastName\": \"Nowviskie\"\n   }\n  ],\n  \"publicationTitle\": \"Journal of Library Administration\",\n  \"publisher\": \"\",\n  \"place\": \"\",\n  \"date\": \"2013/1/1\",\n  \"volume\": \"53\",\n  \"issue\": \"1\",\n  \"section\": \"\",\n  \"partNumber\": \"\",\n  \"partTitle\": \"\",\n  \"pages\": \"53-66\",\n  \"series\": \"\",\n  \"seriesTitle\": \"\",\n  \"seriesText\": \"\",\n  \"journalAbbreviation\": \"Journal of Library Administration\",\n  \"DOI\": \"10.1080/01930826.2013.756698\",\n  \"citationKey\": \"nowviskie_skunks_2013\",\n  \"url\": \"https://www.tandfonline.com/doi/full/10.1080/01930826.2013.756698\",\n  \"accessDate\": \"2014-12-15T17:54:04Z\",\n  \"PMID\": \"\",\n  \"PMCID\": \"\",\n  \"ISSN\": \"0193-0826\",\n  \"archive\": \"\",\n  \"archiveLocation\": \"25 📊\",\n  \"shortTitle\": \"图书馆里的臭鼬学术研发的生产之路\",\n  \"language\": \"en\",\n  \"libraryCatalog\": \"0.9 (Q3)\",\n  \"callNumber\": \"4\",\n  \"rights\": \"\",\n  \"extra\": \"00004\",\n  \"tags\": [\n   {\n    \"tag\": \"#nosource\"\n   },\n   {\n    \"tag\": \"/unread\",\n    \"type\": 1\n   }\n  ],\n  \"collections\": [\n   \"EFDH23BX\"\n  ],\n  \"relations\": {\n   \"dc:replaces\": \"http://zotero.org/groups/30/items/JBFWB27B\"\n  },\n  \"dateAdded\": \"2014-12-15T17:54:04Z\",\n  \"dateModified\": \"2026-01-19T20:42:50Z\"\n }\n}"
+}

@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/primary/events/evtb02",
+    "query": {}
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "error": {
+        "code": 403,
+        "message": "Forbidden",
+        "errors": [
+          {
+            "message": "Forbidden",
+            "domain": "global",
+            "reason": "forbidden"
+          }
+        ],
+        "status": "FORBIDDEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "url": "https://api.zotero.org/groups/30/items/ZZZZZZZZ",
+ "status": 404,
+ "headers": {
+  "content-type": "text/html; charset=UTF-8"
+ },
+ "recorded_at": "2026-11-22T07:37:34.676181+00:00",
+ "redacted": [],
+ "body": "Item does not exist"
+}

@@ -1,0 +1,59 @@
+{
+  "fixture": "transcribe-01",
+  "gap_seconds": 2.5,
+  "files": {
+    "reading_room_minutes.wav": {
+      "script": "script-minutes.txt",
+      "passages": [
+        {
+          "voice": "kal",
+          "text": "The reading room opened at nine on the first of March. The librarian counted forty four visitors before noon. A donation of thirty bound volumes arrived from the harbour board, and each was entered in the accession ledger.",
+          "start_s": 0.0,
+          "end_s": 12.458
+        },
+        {
+          "voice": "slt",
+          "text": "In the afternoon the committee voted to extend the loan period from two weeks to three. The motion carried by seven votes to two. The secretary will write to every member before the end of the month.",
+          "start_s": 14.958,
+          "end_s": 25.363
+        },
+        {
+          "voice": "awb",
+          "text": "Please return all overdue volumes to the front desk by Friday. The reading room will close early on the twenty first of March for the annual stocktake.",
+          "start_s": 27.863,
+          "end_s": 36.463
+        }
+      ],
+      "kind": "audio"
+    },
+    "map_cabinet_notice.mp4": {
+      "script": "script-notice.txt",
+      "passages": [
+        {
+          "voice": "rms",
+          "text": "Notice to readers. The map cabinet is moved to the upper landing. Please ask at the desk for the key, and return it before the room closes.",
+          "start_s": 0.0,
+          "end_s": 8.99
+        }
+      ],
+      "kind": "video",
+      "note": "the picture is a colour test pattern; the speech is in the audio track"
+    },
+    "stocktake_reminder.wav": {
+      "script": "script-reminder.txt",
+      "passages": [
+        {
+          "voice": "kal",
+          "text": "The annual stocktake begins on the twenty first of March.",
+          "start_s": 0.0,
+          "end_s": 3.492
+        }
+      ],
+      "kind": "audio"
+    },
+    "damaged_recording.wav": {
+      "kind": "corrupt",
+      "expect": "not transcribed, with the cause"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+ "causal": [
+  "because",
+  "therefore",
+  "thus",
+  "hence",
+  "consequently",
+  "cause",
+  "causes",
+  "caused",
+  "causing",
+  "lead to",
+  "leads to",
+  "led to",
+  "leading to",
+  "result in",
+  "results in",
+  "resulted in",
+  "resulting in",
+  "due to",
+  "owing to",
+  "as a result",
+  "so that",
+  "give rise to",
+  "gives rise to",
+  "gave rise to",
+  "bring about",
+  "brings about",
+  "brought about"
+ ],
+ "conditional": [
+  "if",
+  "unless",
+  "provided that",
+  "as long as"
+ ],
+ "contrastive": [
+  "but",
+  "however",
+  "although",
+  "though",
+  "whereas",
+  "yet",
+  "nevertheless",
+  "nonetheless",
+  "despite",
+  "in contrast",
+  "unlike",
+  "on the other hand"
+ ],
+ "correlational": [
+  "associated with",
+  "correlates with",
+  "correlated with",
+  "correlate with",
+  "correlation",
+  "linked to",
+  "related to",
+  "connected with",
+  "linked with"
+ ],
+ "forward_only": [
+  "then",
+  "later",
+  "subsequently",
+  "followed by"
+ ],
+ "temporal": [
+  "before",
+  "after",
+  "then",
+  "later",
+  "subsequently",
+  "previously",
+  "first",
+  "finally",
+  "prior to",
+  "earlier",
+  "until",
+  "followed by"
+ ]
+}

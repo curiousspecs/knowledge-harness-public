@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/primary/events/k3d8m2q1vh7n0p4r6s9t5u2b1c",
+    "query": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "kind": "calendar#event",
+      "etag": "\"synthetic-etag-cancelled\"",
+      "id": "k3d8m2q1vh7n0p4r6s9t5u2b1c",
+      "status": "cancelled"
+    }
+  }
+}

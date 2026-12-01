@@ -1,0 +1,37 @@
+{
+  "calendar_id": "fixture-calendar-project-01",
+  "timezone": "America/New_York",
+  "exported_at": "2026-11-16T08:00:00-05:00",
+  "events": [
+    {
+      "id": "evt-p01",
+      "summary": "Reading room visit",
+      "start": "2026-10-14T09:00:00-04:00",
+      "end": "2026-10-14T16:00:00-04:00"
+    },
+    {
+      "id": "evt-p02",
+      "summary": "Fellowship letter of intent due",
+      "start": "2027-01-29",
+      "end": "2027-01-30"
+    },
+    {
+      "id": "evt-p03",
+      "summary": "Symposium (provisional dates)",
+      "start": "2027-03-18",
+      "end": "2027-03-20"
+    },
+    {
+      "id": "evt-p04",
+      "summary": "Panel at the small-archives meeting",
+      "start": "2026-11-06T14:00:00-05:00",
+      "end": "2026-11-06T15:30:00-05:00"
+    },
+    {
+      "id": "evt-p05",
+      "summary": "Symposium abstract deadline",
+      "start": "2027-02-05",
+      "end": "2027-02-06"
+    }
+  ]
+}

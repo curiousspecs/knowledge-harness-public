@@ -1,0 +1,80 @@
+{
+  "calendar_id": "fixture-calendar-01",
+  "owner": "robin.calloway@example.org",
+  "timezone": "America/New_York",
+  "exported_at": "2026-11-09T08:00:00-05:00",
+  "events": [
+    {
+      "id": "evt-001",
+      "summary": "Graduate seminar: Film Historiography",
+      "start": "2026-11-10T10:00:00-05:00",
+      "end": "2026-11-10T12:00:00-05:00",
+      "location": "Room 108",
+      "created": "2026-08-20T09:00:00-04:00",
+      "updated": "2026-08-20T09:00:00-04:00"
+    },
+    {
+      "id": "evt-002",
+      "summary": "Office hours",
+      "start": "2026-11-11T13:00:00-05:00",
+      "end": "2026-11-11T15:00:00-05:00",
+      "location": "Office 331",
+      "created": "2026-08-20T09:05:00-04:00",
+      "updated": "2026-08-20T09:05:00-04:00"
+    },
+    {
+      "id": "evt-003",
+      "summary": "Thesis defence (committee member)",
+      "start": "2026-11-19T13:30:00-05:00",
+      "end": "2026-11-19T15:30:00-05:00",
+      "location": "Seminar Room B",
+      "created": "2026-10-12T10:00:00-04:00",
+      "updated": "2026-10-12T10:00:00-04:00"
+    },
+    {
+      "id": "evt-004",
+      "summary": "Archive visit: reading room, off-site (no laptops or phones in the reading room)",
+      "start": "2026-11-20T08:00:00-05:00",
+      "end": "2026-11-20T18:00:00-05:00",
+      "location": "Example Regional Archive",
+      "created": "2026-10-01T15:00:00-04:00",
+      "updated": "2026-10-01T15:00:00-04:00"
+    },
+    {
+      "id": "evt-005",
+      "summary": "Guest lecture: Local Cinema Histories (visiting class)",
+      "start": "2026-12-01T14:00:00-05:00",
+      "end": "2026-12-01T15:30:00-05:00",
+      "location": "Lecture Hall 2",
+      "created": "2026-09-15T11:00:00-04:00",
+      "updated": "2026-11-05T16:10:00-05:00"
+    },
+    {
+      "id": "evt-006",
+      "summary": "Department meeting",
+      "start": "2026-11-16T15:00:00-05:00",
+      "end": "2026-11-16T16:00:00-05:00",
+      "location": "Room 214",
+      "created": "2026-08-20T09:10:00-04:00",
+      "updated": "2026-08-20T09:10:00-04:00"
+    },
+    {
+      "id": "evt-007",
+      "summary": "Reading group",
+      "start": "2026-11-23T16:00:00-05:00",
+      "end": "2026-11-23T17:30:00-05:00",
+      "location": "Library, Room 2",
+      "created": "2026-09-01T12:00:00-04:00",
+      "updated": "2026-09-01T12:00:00-04:00"
+    },
+    {
+      "id": "evt-008",
+      "summary": "Call with the press about the proofs",
+      "start": "2026-11-13T11:00:00-05:00",
+      "end": "2026-11-13T11:30:00-05:00",
+      "location": "Phone",
+      "created": "2026-11-02T10:00:00-05:00",
+      "updated": "2026-11-02T10:00:00-05:00"
+    }
+  ]
+}

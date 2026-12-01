@@ -1,0 +1,35 @@
+{
+  "source_repository": "curiousspecs/lab-harness",
+  "source_path": "src/labharness/records",
+  "source_commit": "e4d9ee96ffcbf5c8ed6e1da7187b52574cb8af46",
+  "rewrite": {
+    "from": "labharness",
+    "to": "knowledgeharness"
+  },
+  "files": {
+    "__init__.py": {
+      "source_sha256": "7cdcd644eb0c35b2040c8a6c23110b94305262227bd7e3f5783b595030abbcf2",
+      "vendored_sha256": "d485f3272e420ec6b88336300a9ac482ef93ec7783c404d488df6b24f80aaceb"
+    },
+    "__main__.py": {
+      "source_sha256": "d879aa950779399502a02f86b568567be55c9394f1ba2c759048041bb63e1a25",
+      "vendored_sha256": "8a29a199bd1b4a1aeda58506c222d9e5f5711e5e721e19e21e455e50a2d67b6f"
+    },
+    "errors.py": {
+      "source_sha256": "d5a176643c84472d72b10c5cb83733109d5610907879914b3092a918f1b3963b",
+      "vendored_sha256": "d4e442bd72f78381fed38293610cded614222e35f76edca4d05f9ed1e3e7a9e0"
+    },
+    "locking.py": {
+      "source_sha256": "d0904176e02a2f3db4836625f3f213d3d7557f6d2075ac39a54f011e850c5bb4",
+      "vendored_sha256": "fdd6327531ecb1ae804ec82aed7572567eb91a1d6445c3b14a63e089756509d5"
+    },
+    "pathguard.py": {
+      "source_sha256": "7103e8c2451b410d9d35bca95fc9ed89bf208a77d3f537b74fcf89925b2412d0",
+      "vendored_sha256": "8a81f2ec1ba346e72d19f3b2db63a654a3d1a603ff3068082f9bf3344346fc97"
+    },
+    "store.py": {
+      "source_sha256": "88795ded9ab4633b5058b3735fa7cf404f511638bda68e7f15ed7d0f274f1d52",
+      "vendored_sha256": "7604cafd005037e751f84fc22e4017e8dcad136b1fa49a510e60b4dd8a3e257c"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "boosters": {
+  "certainly": 2,
+  "clearly": 2,
+  "definitely": 2,
+  "evidently": 2,
+  "must": 2,
+  "obviously": 2,
+  "surely": 2,
+  "undeniably": 2,
+  "undoubtedly": 2,
+  "unquestionably": 2
+ },
+ "hedges": {
+  "apparently": -1,
+  "appear": -1,
+  "arguably": -1,
+  "can": -1,
+  "conceivably": -2,
+  "could": -2,
+  "largely": -1,
+  "likely": -1,
+  "may": -2,
+  "maybe": -2,
+  "might": -2,
+  "partly": -1,
+  "perhaps": -2,
+  "possible": -2,
+  "possibly": -2,
+  "potentially": -2,
+  "presumably": -1,
+  "probable": -1,
+  "probably": -1,
+  "seem": -1,
+  "seemingly": -1,
+  "somewhat": -1,
+  "tend": -1,
+  "tentatively": -2
+ },
+ "verbs": [
+  "appear",
+  "seem",
+  "tend"
+ ]
+}

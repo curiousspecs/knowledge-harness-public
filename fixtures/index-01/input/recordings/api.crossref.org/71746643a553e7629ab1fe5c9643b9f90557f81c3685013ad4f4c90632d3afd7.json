@@ -1,0 +1,7 @@
+{
+ "url": "https://api.crossref.org/works?filter=doi:10.99999/jpss.2019.8.1.22&rows=1&select=DOI,title,author,issued,published-print,published-online,container-title,volume,issue,page,type,update-to,updated-by",
+ "status": 200,
+ "content_type": "application/json",
+ "recorded_at": "2026-11-21T10:00:12.652109+00:00",
+ "body": "{\"status\":\"ok\",\"message-type\":\"work-list\",\"message-version\":\"1.0.0\",\"message\":{\"facets\":{},\"total-results\":0,\"items\":[],\"items-per-page\":1,\"query\":{\"start-index\":0,\"search-terms\":null}}}"
+}

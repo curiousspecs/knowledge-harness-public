@@ -1,0 +1,5 @@
+# Stored bytes are evidence: never convert line endings.
+fixtures/** -text
+docs/spec/vectors/** -text
+# The vendored record store is checked byte for byte against VENDORED.json.
+src/knowledgeharness/records/** -text

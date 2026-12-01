@@ -1,0 +1,32 @@
+{
+ "exempt_followers": {
+  "not": [
+   "only"
+  ]
+ },
+ "fail_to": [
+  "fail",
+  "fails",
+  "failed",
+  "failing"
+ ],
+ "negators": [
+  "not",
+  "no",
+  "never",
+  "none",
+  "nobody",
+  "nothing",
+  "nowhere",
+  "neither",
+  "nor",
+  "without",
+  "cannot",
+  "unable",
+  "lack",
+  "lacks",
+  "lacked",
+  "lacking"
+ ],
+ "suffix": "n't"
+}

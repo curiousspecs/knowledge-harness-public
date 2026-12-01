@@ -1,0 +1,7 @@
+{
+ "url": "https://api.openalex.org/works/https://doi.org/10.99999/jpss.2014.3.2.101?select=id,doi,title,display_name,authorships,publication_year,publication_date,biblio,primary_location,type,is_retracted",
+ "status": 404,
+ "content_type": "application/json",
+ "recorded_at": "2026-11-21T10:00:15.754611+00:00",
+ "body": "{\"error\": \"Not Found\", \"message\": \"Work https://doi.org/10.99999/jpss.2014.3.2.101 not found\"}"
+}

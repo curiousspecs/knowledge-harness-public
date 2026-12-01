@@ -1,0 +1,7 @@
+{
+ "url": "https://api.crossref.org/works?filter=doi:10.18146/2213-7653.2018.338&rows=1&select=DOI,title,author,issued,published-print,published-online,container-title,volume,issue,page,type,update-to,updated-by",
+ "status": 200,
+ "content_type": "application/json",
+ "recorded_at": "2026-11-21T10:00:00.528120+00:00",
+ "body": "{\"status\":\"ok\",\"message-type\":\"work-list\",\"message-version\":\"1.0.0\",\"message\":{\"facets\":{},\"total-results\":1,\"items\":[{\"issue\":\"1\",\"DOI\":\"10.18146\\/2213-7653.2018.338\",\"type\":\"journal-article\",\"page\":\"54\",\"title\":[\"Approaches to Spatial Analysis in a Local Cinema History Research\"],\"volume\":\"21\",\"author\":[{\"ORCID\":\"https:\\/\\/orcid.org\\/0000-0003-0870-2165\",\"authenticated-orcid\":false,\"given\":\"Ter\\u00e9zia\",\"family\":\"Porub\\u010dansk\\u00e1\",\"sequence\":\"first\",\"affiliation\":[],\"role\":[{\"role\":\"author\",\"vocabulary\":\"crossref\"}]}],\"published-online\":{\"date-parts\":[[2018,6,28]]},\"container-title\":[\"TMG Journal for Media History\"],\"issued\":{\"date-parts\":[[2018,6,28]]}}],\"items-per-page\":1,\"query\":{\"start-index\":0,\"search-terms\":null}}}"
+}

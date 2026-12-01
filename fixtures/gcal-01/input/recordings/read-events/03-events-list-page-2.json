@@ -1,0 +1,118 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/primary/events",
+    "query": {
+      "timeMin": "2026-11-01T00:00:00+00:00",
+      "timeMax": "2027-01-01T00:00:00+00:00",
+      "singleEvents": "true",
+      "orderBy": "startTime",
+      "maxResults": "250",
+      "pageToken": "synthetic-page-token-2"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "kind": "calendar#events",
+      "etag": "\"synthetic-list-etag\"",
+      "summary": "Owner Calendar",
+      "description": "",
+      "updated": "2026-11-10T09:30:00.000Z",
+      "timeZone": "America/New_York",
+      "accessRole": "owner",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ],
+      "items": [
+        {
+          "kind": "calendar#event",
+          "etag": "\"synthetic-etag-evtb01\"",
+          "id": "evtb01",
+          "status": "confirmed",
+          "htmlLink": "https://www.google.com/calendar/event?eid=synthetic-evtb01",
+          "created": "2026-10-01T09:00:00.000Z",
+          "updated": "2026-11-10T09:30:00.000Z",
+          "summary": "Reading room visit, Marlow Green",
+          "creator": {
+            "email": "owner@example.invalid",
+            "self": true
+          },
+          "organizer": {
+            "email": "owner@example.invalid",
+            "self": true,
+            "displayName": "Owner Calendar"
+          },
+          "start": {
+            "dateTime": "2026-12-03T09:00:00-05:00",
+            "timeZone": "America/New_York"
+          },
+          "end": {
+            "dateTime": "2026-12-03T15:00:00-05:00",
+            "timeZone": "America/New_York"
+          },
+          "iCalUID": "evtb01@google.com",
+          "sequence": 0,
+          "reminders": {
+            "useDefault": true
+          },
+          "eventType": "default"
+        },
+        {
+          "kind": "calendar#event",
+          "etag": "\"synthetic-etag-evtb03\"",
+          "id": "evtb03",
+          "status": "confirmed",
+          "htmlLink": "https://www.google.com/calendar/event?eid=synthetic-evtb03",
+          "created": "2026-10-01T09:00:00.000Z",
+          "updated": "2026-11-10T09:30:00.000Z",
+          "summary": "Department meeting",
+          "creator": {
+            "email": "owner@example.invalid",
+            "self": true
+          },
+          "organizer": {
+            "email": "chair@example.invalid",
+            "displayName": "Department Chair"
+          },
+          "start": {
+            "dateTime": "2026-12-15T10:00:00-05:00",
+            "timeZone": "America/New_York"
+          },
+          "end": {
+            "dateTime": "2026-12-15T11:00:00-05:00",
+            "timeZone": "America/New_York"
+          },
+          "iCalUID": "evtb03@google.com",
+          "sequence": 0,
+          "reminders": {
+            "useDefault": true
+          },
+          "eventType": "default",
+          "attendees": [
+            {
+              "email": "chair@example.invalid",
+              "responseStatus": "accepted",
+              "organizer": true
+            },
+            {
+              "email": "owner@example.invalid",
+              "self": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "colleague@example.invalid",
+              "responseStatus": "needsAction"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

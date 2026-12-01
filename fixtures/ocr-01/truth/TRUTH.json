@@ -1,0 +1,62 @@
+{
+  "fixture": "ocr-01",
+  "files": {
+    "ledger_scan.pdf": {
+      "pages": 7,
+      "lang": "eng",
+      "plants": {
+        "upside_down": [
+          2
+        ],
+        "two_column": [
+          3
+        ],
+        "blank": [
+          4
+        ],
+        "short_leaf": [
+          5
+        ],
+        "sideways": [
+          6
+        ],
+        "damaged": [
+          7
+        ]
+      },
+      "turn_to_read": {
+        "2": 180,
+        "6": 270
+      },
+      "verdicts": {
+        "1": "OK",
+        "2": "OK",
+        "3": "OK",
+        "4": "BLANK",
+        "5": "LOW",
+        "6": "OK",
+        "7": "GARBLED"
+      },
+      "columns": {
+        "3": {
+          "left_lines": 15,
+          "right_lines": 14
+        }
+      }
+    },
+    "greek_leaf.pdf": {
+      "pages": 2,
+      "lang": "ell",
+      "plants": {
+        "upside_down_non_latin": [
+          2
+        ]
+      },
+      "turn_to_read": {},
+      "verdicts": {
+        "1": "OK",
+        "2": "not GARBLED"
+      }
+    }
+  }
+}

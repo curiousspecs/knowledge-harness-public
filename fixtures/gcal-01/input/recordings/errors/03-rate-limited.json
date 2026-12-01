@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/primary/events/evtb02",
+    "query": {}
+  },
+  "response": {
+    "status": 429,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "retry-after": "30"
+    },
+    "body": {
+      "error": {
+        "code": 429,
+        "message": "Rate Limit Exceeded",
+        "errors": [
+          {
+            "message": "Rate Limit Exceeded",
+            "domain": "global",
+            "reason": "rateLimitExceeded"
+          }
+        ],
+        "status": "RATELIMITEXCEEDED"
+      }
+    }
+  }
+}

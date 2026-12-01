@@ -1,0 +1,16 @@
+{
+ "url": "https://api.zotero.org/groups/30/items/8RFN8KWR/children?format=json&limit=100&start=0&sort=dateAdded&direction=asc",
+ "status": 200,
+ "headers": {
+  "content-type": "application/json",
+  "total-results": "2",
+  "link": "<https://www.zotero.org/groups/30/items/8RFN8KWR/children>; rel=\"alternate\"",
+  "last-modified-version": "8286417"
+ },
+ "recorded_at": "2026-11-22T07:37:35.324983+00:00",
+ "redacted": [
+  "createdByUser",
+  "lastModifiedByUser"
+ ],
+ "body": "[\n {\n  \"key\": \"JWP8RPQH\",\n  \"version\": 4296,\n  \"library\": {\n   \"type\": \"group\",\n   \"id\": 30,\n   \"name\": \"Digital Humanities\",\n   \"links\": {\n    \"alternate\": {\n     \"href\": \"https://www.zotero.org/groups/digital_humanities\",\n     \"type\": \"text/html\"\n    }\n   }\n  },\n  \"links\": {\n   \"self\": {\n    \"href\": \"https://api.zotero.org/groups/30/items/JWP8RPQH\",\n    \"type\": \"application/json\"\n   },\n   \"alternate\": {\n    \"href\": \"https://www.zotero.org/groups/digital_humanities/items/JWP8RPQH\",\n    \"type\": \"text/html\"\n   },\n   \"up\": {\n    \"href\": \"https://api.zotero.org/groups/30/items/8RFN8KWR\",\n    \"type\": \"application/json\"\n   }\n  },\n  \"meta\": {},\n  \"data\": {\n   \"key\": \"JWP8RPQH\",\n   \"version\": 4296,\n   \"parentItem\": \"8RFN8KWR\",\n   \"itemType\": \"attachment\",\n   \"linkMode\": \"linked_url\",\n   \"title\": \"Google Books Link\",\n   \"accessDate\": \"2014-12-22T13:20:17Z\",\n   \"url\": \"http://books.google.com/books?id=7eznXqyg6A8C\",\n   \"note\": \"\",\n   \"contentType\": \"text/html\",\n   \"charset\": \"\",\n   \"tags\": [],\n   \"relations\": {},\n   \"dateAdded\": \"2014-12-22T13:20:17Z\",\n   \"dateModified\": \"2014-12-22T13:20:17Z\"\n  }\n },\n {\n  \"key\": \"F9PDAM7C\",\n  \"version\": 4392,\n  \"library\": {\n   \"type\": \"group\",\n   \"id\": 30,\n   \"name\": \"Digital Humanities\",\n   \"links\": {\n    \"alternate\": {\n     \"href\": \"https://www.zotero.org/groups/digital_humanities\",\n     \"type\": \"text/html\"\n    }\n   }\n  },\n  \"links\": {\n   \"self\": {\n    \"href\": \"https://api.zotero.org/groups/30/items/F9PDAM7C\",\n    \"type\": \"application/json\"\n   },\n   \"alternate\": {\n    \"href\": \"https://www.zotero.org/groups/digital_humanities/items/F9PDAM7C\",\n    \"type\": \"text/html\"\n   },\n   \"up\": {\n    \"href\": \"https://api.zotero.org/groups/30/items/8RFN8KWR\",\n    \"type\": \"application/json\"\n   }\n  },\n  \"meta\": {},\n  \"data\": {\n   \"key\": \"F9PDAM7C\",\n   \"version\": 4392,\n   \"parentItem\": \"8RFN8KWR\",\n   \"itemType\": \"attachment\",\n   \"linkMode\": \"linked_url\",\n   \"title\": \"Google Books Link\",\n   \"accessDate\": \"2014-12-22T13:32:26Z\",\n   \"url\": \"http://books.google.com/books?id=7eznXqyg6A8C\",\n   \"note\": \"\",\n   \"contentType\": \"text/html\",\n   \"charset\": \"\",\n   \"tags\": [],\n   \"relations\": {},\n   \"dateAdded\": \"2014-12-22T13:32:26Z\",\n   \"dateModified\": \"2015-02-22T15:34:33Z\"\n  }\n }\n]"
+}

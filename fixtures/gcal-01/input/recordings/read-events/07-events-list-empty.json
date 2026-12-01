@@ -1,0 +1,35 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/empty%40example.invalid/events",
+    "query": {
+      "timeMin": "2026-11-01T00:00:00+00:00",
+      "timeMax": "2027-01-01T00:00:00+00:00",
+      "singleEvents": "true",
+      "orderBy": "startTime",
+      "maxResults": "250"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "kind": "calendar#events",
+      "etag": "\"synthetic-list-etag\"",
+      "summary": "Empty",
+      "description": "",
+      "updated": "2026-11-10T09:30:00.000Z",
+      "timeZone": "America/New_York",
+      "accessRole": "owner",
+      "defaultReminders": [
+        {
+          "method": "popup",
+          "minutes": 10
+        }
+      ],
+      "items": []
+    }
+  }
+}

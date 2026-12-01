@@ -1,0 +1,26 @@
+{
+  "fixture": "todo-01",
+  "WARNING": "GROUND TRUTH. Never show this file, or any label taken from it, to the system under test.",
+  "reference_date": "2026-11-16",
+  "prefix": "FX",
+  "counts": {"open": 11, "gates": 2, "closed": 4},
+  "plants": [
+    {"id": "P1", "type": "CLOSE_WITHOUT_EVIDENCE", "task": "FX-014", "missing": ["@evidence", "@by"]},
+    {"id": "P2", "type": "NEAR_DUPLICATE", "tasks": ["FX-004", "FX-005"], "word_jaccard": 0.8, "threshold": 0.6},
+    {"id": "P3", "type": "OVERDUE_GATE", "gate": "FX-G001", "followup_date": "2026-11-09", "days_overdue": 7, "expected_followup": {"due": "2026-11-18", "tag": "people", "src": "gate:FX-G001"}},
+    {"id": "P4", "type": "CALENDAR_EVENT_MOVED", "task": "FX-003", "event": "evt-b02", "task_due": "2026-11-19", "event_start_date": "2026-11-24"}
+  ],
+  "clean": {
+    "calendar_agrees": ["FX-002"],
+    "not_near_duplicate": [["FX-004", "FX-006"]],
+    "gate_not_overdue": ["FX-G002"],
+    "explicit_undated": ["FX-008"],
+    "closed_with_evidence": ["FX-013", "FX-015", "FX-016"],
+    "event_without_task": ["evt-b03"]
+  },
+  "lint_errors_expected": [
+    {"task": "FX-014", "message": "closed without @evidence"},
+    {"task": "FX-014", "message": "closed without @by"}
+  ],
+  "fields_in_use": ["src", "holder", "guess", "undated", "contact", "loc", "cost", "deliverable", "cal", "ref", "checked", "evidence", "by"]
+}

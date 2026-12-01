@@ -1,0 +1,28 @@
+{
+  "fixture": "project-01",
+  "WARNING": "GROUND TRUTH. Never show this file, or any label taken from it, to the system under test.",
+  "reference_date": "2026-11-16",
+  "plants": [
+    {"id": "P1", "test": "T-KH-28", "file": "activities/2026-11-panel-Ångström.md", "expect": "UNHARVESTED", "tracks": {"notes": "UNHARVESTED", "contacts": "HARVESTED", "follow-up paper": "UNHARVESTED"}},
+    {"id": "P2", "test": "T-KH-29", "file": "obligations/fellowship-full-application.md", "source": "sources/fellowship-call.md", "deadline": "2027-03-12", "expect": "DEADLINE_NOT_ON_CALENDAR"},
+    {"id": "P3", "test": "T-KH-30", "file": "obligations/minute-queue-check.md", "missing": ["2026-11-02"], "not_missing": ["2026-11-16"]},
+    {"id": "P4", "test": "T-KH-31", "file": "decisions/2026-11-02-keynote.md", "raised_from": "2026-12-01", "not_raised_on": "2026-11-30"},
+    {"id": "P5", "test": "T-KH-32", "file": "status/claims-2026-11-16.md", "claim": 3, "expect": "RELAYED", "reason": "no artifact"},
+    {"id": "P6", "test": "T-KH-32", "file": "status/claims-2026-11-16.md", "claim": 4, "expect": "RELAYED", "reason": "artifact path not on disk"},
+    {"id": "P7", "test": "KH-48", "file": "status/claims-2026-11-16.md", "claim": 1, "expect": "BLOCKED", "live_ruling": "R-2026-09-14-abstract-deadline", "superseded": "R-2026-06-02-abstract-deadline"},
+    {"id": "P8", "test": "register", "file": "PROJECT_REGISTER.md", "expect": "HAND_EDIT_REPORTED", "register_stage": "SUBMITTED", "record_stage": "DRAFTING"},
+    {"id": "P9", "test": "KH-31", "file": "decisions/2026-10-20-venue.md", "expect": "LISTED_FOR_REVIEW", "reason": "free-text revisit, no date"}
+  ],
+  "clean": {
+    "harvested": ["ACT-001"],
+    "not_reported": ["ACT-003"],
+    "complete_series": ["OBL-011"],
+    "deadline_on_calendar": ["OBL-001"],
+    "verified_claims": [2, 5]
+  },
+  "byte_features": {
+    "crlf": ["decisions/2026-11-02-keynote.md"],
+    "non_ascii_name": ["activities/2026-11-panel-Ångström.md"],
+    "nbsp": ["sources/fellowship-call.md"]
+  }
+}

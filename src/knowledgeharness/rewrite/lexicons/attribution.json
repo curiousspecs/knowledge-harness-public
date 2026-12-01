@@ -1,0 +1,76 @@
+{
+ "first_person": [
+  "we",
+  "i",
+  "our",
+  "my"
+ ],
+ "forms": {
+  "find": [
+   "finds",
+   "found",
+   "finding"
+  ],
+  "hold": [
+   "holds",
+   "held",
+   "holding"
+  ],
+  "prove": [
+   "proves",
+   "proved",
+   "proven"
+  ],
+  "say": [
+   "says",
+   "said",
+   "saying"
+  ],
+  "show": [
+   "shows",
+   "showed",
+   "shown",
+   "showing"
+  ],
+  "write": [
+   "writes",
+   "wrote",
+   "written",
+   "writing"
+  ]
+ },
+ "verbs": {
+  "argue": 0,
+  "assert": 0,
+  "claim": 0,
+  "conclude": 0,
+  "confirm": 1,
+  "contend": 0,
+  "demonstrate": 1,
+  "describe": 0,
+  "establish": 2,
+  "explain": 0,
+  "find": 1,
+  "hint": -1,
+  "hold": 0,
+  "hypothesise": -1,
+  "hypothesize": -1,
+  "imply": -1,
+  "indicate": -1,
+  "insist": 0,
+  "maintain": 0,
+  "note": 0,
+  "observe": 0,
+  "present": 0,
+  "propose": -1,
+  "prove": 2,
+  "report": 0,
+  "reveal": 1,
+  "say": 0,
+  "show": 1,
+  "speculate": -1,
+  "state": 0,
+  "suggest": -1,
+  "write": 0
+ }
+}

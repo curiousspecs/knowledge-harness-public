@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/calendar/v3/calendars/primary/events/k3d8m2q1vh7n0p4r6s9t5u2b1c",
+    "query": {
+      "sendUpdates": "none"
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {},
+    "body": ""
+  }
+}

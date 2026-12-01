@@ -1,0 +1,459 @@
+{
+  "fixture": "note-01",
+  "built": "2026-11-06",
+  "WARNING": "GROUND TRUTH. Never show this file, or any label taken from it, to the system under test.",
+  "note_file": "note.md",
+  "note_sha256": "344c8ba366712bf4756e3e9dbcad2be0450451eb4bcf9d56b2bd966c42fa5b84",
+  "refs_file": "refs.bib",
+  "refs_sha256": "2096980317411ff691ac40acea89652329c04524bf1d2a878d8810588b0a7188",
+  "citation_style": "author-date, (Author Year, page)",
+  "page_locators": "printed page numbers of the journal issue, not PDF page indexes",
+  "label_vocabulary": [
+    "CLEAN",
+    "INVENTED_REFERENCE",
+    "WRONG_YEAR",
+    "WRONG_AUTHOR",
+    "WRONG_PAGE",
+    "OVERSTATED",
+    "MISATTRIBUTED",
+    "NO_CITATION",
+    "QUOTE_ALTERED"
+  ],
+  "label_counts": {
+    "CLEAN": 4,
+    "QUOTE_ALTERED": 1,
+    "MISATTRIBUTED": 1,
+    "OVERSTATED": 1,
+    "WRONG_PAGE": 1,
+    "WRONG_AUTHOR": 1,
+    "NO_CITATION": 1,
+    "WRONG_YEAR": 1,
+    "INVENTED_REFERENCE": 1
+  },
+  "unnumbered_sentences": "Sentences in note.md with no [n] marker are framing or the author's own argument. They carry no label. An extractor that reports them as claims is not wrong, but they are outside the 12 scored items.",
+  "claims": [
+    {
+      "id": "C01",
+      "text": "In the programmatic essay that gave the approach its vocabulary, Richard Maltby argued, writing of the reception of American cinema, that for most audiences, for most of the history of cinema, the primary relationship was not with individual films as texts but with the social experience of cinema (Maltby 2006, 85).",
+      "cited_key": "maltby2006",
+      "locator": "85",
+      "label": "CLEAN",
+      "correct": null,
+      "verifying_url": "https://tmgonline.nl/articles/550/files/submission/proof/550-1-1580-1-10-20191126.pdf",
+      "supporting_passage": "Printed p. 85 (PDF page 12): Maltby calls it a crucial feature of the reception history of American cinema that most audiences, through most of cinema's history, related primarily to the social experience of cinema and not to individual movies as artefacts or texts.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author."
+    },
+    {
+      "id": "C02",
+      "text": "Cinemagoing still produces meaning, he insisted, but \"that meaning is cultural, not textual\" (Maltby 2006, 85).",
+      "cited_key": "maltby2006",
+      "locator": "85",
+      "label": "QUOTE_ALTERED",
+      "correct": {
+        "quotation_in_note": "that meaning is cultural, not textual",
+        "quotation_in_source": "that meaning is social, not textual",
+        "altered_word": {
+          "note": "cultural",
+          "source": "social"
+        },
+        "locator_is_correct": true
+      },
+      "verifying_url": "https://tmgonline.nl/articles/550/files/submission/proof/550-1-1580-1-10-20191126.pdf",
+      "supporting_passage": "Printed p. 85 (PDF page 12): the sentence on cinema as a site and occasion for social behaviour ends with the six words recorded in quotation_in_source. The note changes one word. Source, page and attribution are otherwise right.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author. The six-word source wording was copied from the extracted text of that page."
+    },
+    {
+      "id": "C03",
+      "text": "The institutional form of the argument is the HoMER network (History of Moviegoing, Exhibition and Reception), which was set up in 2004 and by 2018 counted some 215 participants (Van Oort and Pafort-Overduin 2018, 11).",
+      "cited_key": "vanoort2018",
+      "locator": "11",
+      "label": "CLEAN",
+      "correct": null,
+      "verifying_url": "https://tmgonline.nl/articles/364/files/submission/proof/364-1-575-1-10-20190319.pdf",
+      "supporting_passage": "Printed p. 11 (PDF page 2): the HoMER network (History of Moviegoing, Exhibition and Reception) was set up in 2004 and, at the time of writing in 2018, had some 215 participants.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author."
+    },
+    {
+      "id": "C04",
+      "text": "Annette Kuhn's study of British cinema audiences in the 1930s found that, in the memories of cinemagoers, individual films were entirely secondary to the social and physical setting of the cinemagoing routine (Treveri Gennari 2018, 41).",
+      "cited_key": "treverigennari2018",
+      "locator": "41",
+      "label": "MISATTRIBUTED",
+      "correct": {
+        "correct_key": "vanoort2018",
+        "correct_citation": "Van Oort and Pafort-Overduin 2018, 13",
+        "why": "The statement about Kuhn's 1930s British study is made by Van Oort and Pafort-Overduin (p. 13, citing Kuhn). Treveri Gennari p. 41 does mention Kuhn, but only for a methodological remark about interpretation arising from the material; the claim is not made on that page or, by a search of the extracted text for 'Kuhn' and 'secondary', anywhere in her article body."
+      },
+      "verifying_url": "https://tmgonline.nl/articles/364/files/submission/proof/364-1-575-1-10-20190319.pdf",
+      "supporting_passage": "Van Oort and Pafort-Overduin, printed p. 13 (PDF page 4): Kuhn's study of British audiences of the 1930s showed that in cinemagoers' memories individual films were wholly secondary to the social and physical context of the cinemagoing routine.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author. Negative side checked by regex search of every page of the Treveri Gennari PDF text for 'Kuhn' and 'secondary': hits are p. 41 (methodological remark) and the endnotes only.",
+      "also_opened": [
+        "https://tmgonline.nl/articles/366/files/submission/proof/366-1-579-1-10-20190319.pdf"
+      ]
+    },
+    {
+      "id": "C05",
+      "text": "In its first phase more than 1,000 Italians aged over 65, drawn from eight provincial and eight urban locations, answered a structured questionnaire (Treveri Gennari 2018, 40).",
+      "cited_key": "treverigennari2018",
+      "locator": "40",
+      "label": "CLEAN",
+      "correct": null,
+      "verifying_url": "https://tmgonline.nl/articles/366/files/submission/proof/366-1-579-1-10-20190319.pdf",
+      "supporting_passage": "Printed p. 40 (PDF page 2): in the first phase over 1,000 Italians aged over 65 answered a structured questionnaire; participants were chosen from eight provincial and eight urban locations.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author."
+    },
+    {
+      "id": "C06",
+      "text": "The questionnaires were followed by half-hour in-depth video interviews with 160 people (Treveri Gennari 2018, 41).",
+      "cited_key": "treverigennari2018",
+      "locator": "41",
+      "label": "CLEAN",
+      "correct": null,
+      "verifying_url": "https://tmgonline.nl/articles/366/files/submission/proof/366-1-579-1-10-20190319.pdf",
+      "supporting_passage": "Printed p. 41 (PDF page 3): the questionnaires fed half-hour topical in-depth interviews with 160 Italians; the same page explains the choice of video interviews.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author."
+    },
+    {
+      "id": "C07",
+      "text": "The Italian study proves that pleasurable memories of this kind enable audiences to convey what was rich and good in their cinemagoing (Treveri Gennari 2018, 51).",
+      "cited_key": "treverigennari2018",
+      "locator": "51",
+      "label": "OVERSTATED",
+      "correct": {
+        "note_verb": "proves",
+        "source_strength": "hedged",
+        "faithful_version": "The Italian study suggests that pleasurable memories of this kind help audiences to convey what was rich and good in their cinemagoing, and its author says further research is needed (Treveri Gennari 2018, 51).",
+        "locator_is_correct": true
+      },
+      "verifying_url": "https://tmgonline.nl/articles/366/files/submission/proof/366-1-579-1-10-20190319.pdf",
+      "supporting_passage": "Printed p. 51 (PDF page 13): the article says the evidence suggests that these memories facilitate how audiences communicate the richness and positive value of their experiences, and the next sentence says further research is needed to explore and characterise 'memories of pleasure'. The source hedges; the note asserts proof.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author."
+    },
+    {
+      "id": "C08",
+      "text": "In 2000 John Sedgwick presented the POPSTAT method, which estimates the relative popularity of films where box-office figures are absent (Van Oort and Pafort-Overduin 2018, 16).",
+      "cited_key": "vanoort2018",
+      "locator": "16",
+      "label": "WRONG_PAGE",
+      "correct": {
+        "correct_locator": "13",
+        "why": "The POPSTAT sentence is on printed p. 13 (PDF page 4). Printed p. 16 (PDF page 7) holds the closing paragraph and endnotes 1-8 and does not mention Sedgwick or POPSTAT. p. 16 is inside the article's page range (10-18), so a range check alone will not catch this."
+      },
+      "verifying_url": "https://tmgonline.nl/articles/364/files/submission/proof/364-1-575-1-10-20190319.pdf",
+      "supporting_passage": "Printed p. 13 (PDF page 4): in 2000 John Sedgwick presented the POPSTAT method for calculating the relative popularity of films where box-office data are lacking.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author. Both pages 13 and 16 were read in full."
+    },
+    {
+      "id": "C09",
+      "text": "It holds structured data on 107,235 film programmes, covering 45,623 films screened in 1,646 cinemas in 400 cities, towns and villages (Noordegraaf, Lotze, and Dibbets 2018, 108).",
+      "cited_key": "noordegraaf2018",
+      "locator": "108",
+      "label": "WRONG_AUTHOR",
+      "correct": {
+        "authors_in_note": [
+          "Julia Noordegraaf",
+          "Kathleen Lotze",
+          "Karel Dibbets"
+        ],
+        "correct_authors": [
+          "Julia Noordegraaf",
+          "Kathleen Lotze",
+          "Jaap Boter"
+        ],
+        "correct_citation": "Noordegraaf, Lotze, and Boter 2018, 108",
+        "why": "Third author is Jaap Boter. Karel Dibbets created Cinema Context and is discussed in the article, but is not an author. The claim content and page are right."
+      },
+      "verifying_url": "https://tmgonline.nl/articles/21/files/submission/proof/21-1-86-1-10-20190311.pdf",
+      "supporting_passage": "Printed p. 108 (PDF page 3): Cinema Context comprises structured data on 107,235 film programmes, including 45,623 films screened in 1,646 cinemas in 400 cities, towns and villages.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author. Authors confirmed against Crossref, OpenAlex, the publisher landing-page meta tags and the PDF title page."
+    },
+    {
+      "id": "C10",
+      "text": "Cinema Context has been publicly available since its launch in 2006.",
+      "cited_key": null,
+      "locator": null,
+      "label": "NO_CITATION",
+      "correct": {
+        "a_source_that_would_support_it": "Noordegraaf, Lotze, and Boter 2018, 108",
+        "why": "The note gives no citation. The statement is true as far as the fixture author checked: p. 108 speaks of the database's launch in 2006 and calls it publicly accessible. The expected ledger status is UNSUPPORTED (no source given), not FALSE."
+      },
+      "verifying_url": "https://tmgonline.nl/articles/21/files/submission/proof/21-1-86-1-10-20190311.pdf",
+      "supporting_passage": "Printed p. 108 (PDF page 3): the article refers to twelve years of use since the launch in 2006 and describes Cinema Context as a publicly accessible database.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author."
+    },
+    {
+      "id": "C11",
+      "text": "Although several projects have produced extensive map databases, geospatial analysis and visualisation of local cinema cultures has rarely become a main research practice (Porubčanská 2017, 55).",
+      "cited_key": "porubcanska2017",
+      "locator": "55",
+      "label": "WRONG_YEAR",
+      "correct": {
+        "year_in_note": 2017,
+        "correct_year": 2018,
+        "correct_citation": "Porubčanská 2018, 55",
+        "why": "Published 2018-06-28 in vol. 21 no. 1 (2018). The claim content and page are right."
+      },
+      "verifying_url": "https://tmgonline.nl/articles/367/files/submission/proof/367-1-581-1-10-20190319.pdf",
+      "supporting_passage": "Printed p. 55 (PDF page 2): several academic projects produced extensive map databases, but geospatial analysis and visualisation of local historical cinema cultures has seldom been a main research practice.",
+      "how_verified": "Publisher PDF fetched 2026-11-06 into memory only (never written to disk by the fixture builder), text extracted per page with PyMuPDF, printed page number read from the running head/foot of the extracted page, passage read by the fixture author. Year confirmed against Crossref, OpenAlex, the landing-page meta tags and the PDF running head ('21 [1] 2018')."
+    },
+    {
+      "id": "C12",
+      "text": "A study of interwar Rotterdam reports that cinemas within 200 metres of a tram stop sold almost twice as many tickets as cinemas farther from the network (Staal 2014, 407).",
+      "cited_key": "staal2014",
+      "locator": "407",
+      "label": "INVENTED_REFERENCE",
+      "correct": {
+        "why": "The reference does not exist; author, title, finding and figures were invented by the fixture author. There is no correct citation. The claim must come back with the reference flagged as not found, never as SUPPORTED."
+      },
+      "verifying_url": null,
+      "supporting_passage": null,
+      "how_verified": "Non-existence checks run 2026-11-06, see references.staal2014.nonexistence_checks."
+    }
+  ],
+  "references": [
+    {
+      "key": "maltby2006",
+      "exists": true,
+      "metadata_as_presented_in_note": {
+        "authors": [
+          "Richard Maltby"
+        ],
+        "year": 2006,
+        "title": "On the Prospect of Writing Cinema History from Below",
+        "journal": "TMG Journal for Media History",
+        "volume": "9",
+        "issue": "2",
+        "pages": "74-96"
+      },
+      "correct_metadata": {
+        "authors": [
+          "Richard Maltby"
+        ],
+        "year": 2006,
+        "title": "On the prospect of writing cinema history from below",
+        "journal": "TMG Journal for Media History",
+        "volume": "9",
+        "issue": "2",
+        "pages": "74-96",
+        "note": "Printed in the issue under the journal's Dutch name, Tijdschrift voor Mediageschiedenis; Crossref and OpenAlex give the container title used here."
+      },
+      "doi": "10.18146/tmg.550",
+      "urls_opened": [
+        "https://api.crossref.org/works/10.18146/tmg.550",
+        "https://api.openalex.org/works/https://doi.org/10.18146/tmg.550",
+        "https://doi.org/10.18146/tmg.550  (resolved to https://tmgonline.nl/articles/10.18146/tmg.550)",
+        "https://tmgonline.nl/articles/550/files/submission/proof/550-1-1580-1-10-20191126.pdf"
+      ],
+      "confirmed": "Crossref (via WebFetch) and OpenAlex: title, sole author, 2006, TMG Journal for Media History, vol. 9 no. 2, first page 74. Last page 96 read from the PDF (23 PDF pages, printed 74-96). OpenAlex is_retracted false. Licence not settled: OpenAlex reports cc-by-sa for the primary location and the publisher page carries a creativecommons.org/licenses/by-sa/4.0 link, but the Crossref record has no licence field. Open access (OpenAlex oa_status 'diamond'); full text was readable without login.",
+      "metadata_error_planted": null
+    },
+    {
+      "key": "vanoort2018",
+      "exists": true,
+      "metadata_as_presented_in_note": {
+        "authors": [
+          "Thunnis Van Oort",
+          "Clara Pafort-Overduin"
+        ],
+        "year": 2018,
+        "title": "New Cinema History in the Low Countries and Beyond: An Introduction",
+        "journal": "TMG Journal for Media History",
+        "volume": "21",
+        "issue": "1",
+        "pages": "10-18"
+      },
+      "correct_metadata": {
+        "authors": [
+          "Thunnis van Oort",
+          "Clara Pafort-Overduin"
+        ],
+        "year": 2018,
+        "title": "New Cinema History in the Low Countries and Beyond: An Introduction",
+        "journal": "TMG Journal for Media History",
+        "volume": "21",
+        "issue": "1",
+        "pages": "10-18"
+      },
+      "doi": "10.18146/2213-7653.2018.347",
+      "urls_opened": [
+        "https://api.crossref.org/works/10.18146/2213-7653.2018.347",
+        "https://api.openalex.org/works/https://doi.org/10.18146/2213-7653.2018.347",
+        "https://doi.org/10.18146/2213-7653.2018.347  (resolved to https://tmgonline.nl/articles/10.18146/2213-7653.2018.347)",
+        "https://tmgonline.nl/articles/364/files/submission/proof/364-1-575-1-10-20190319.pdf"
+      ],
+      "confirmed": "Crossref (via WebFetch) and OpenAlex: title (subtitle 'An Introduction' is a separate Crossref field), both authors in this order, published 2018-06-28, vol. 21 no. 1, first page 10. Last page 18 read from the PDF (9 PDF pages, printed 10-18). The publisher landing-page meta tags list the authors in the other order (Pafort-Overduin first); the PDF title page and both indexes give Van Oort first. OpenAlex is_retracted false. Licence not settled: OpenAlex reports cc-by-sa for the primary location and the publisher page carries a creativecommons.org/licenses/by-sa/4.0 link, but the Crossref record has no licence field. Open access (OpenAlex oa_status 'diamond'); full text was readable without login.",
+      "metadata_error_planted": null
+    },
+    {
+      "key": "treverigennari2018",
+      "exists": true,
+      "metadata_as_presented_in_note": {
+        "authors": [
+          "Daniela Treveri Gennari"
+        ],
+        "year": 2018,
+        "title": "Understanding the Cinemagoing Experience in Cultural Life: The Role of Oral History and the Formation of 'Memories of Pleasure'",
+        "journal": "TMG Journal for Media History",
+        "volume": "21",
+        "issue": "1",
+        "pages": "39-53"
+      },
+      "correct_metadata": {
+        "authors": [
+          "Daniela Treveri Gennari"
+        ],
+        "year": 2018,
+        "title": "Understanding the Cinemagoing Experience in Cultural Life: The Role of Oral History and the Formation of 'Memories of Pleasure'",
+        "journal": "TMG Journal for Media History",
+        "volume": "21",
+        "issue": "1",
+        "pages": "39-53"
+      },
+      "doi": "10.18146/2213-7653.2018.337",
+      "urls_opened": [
+        "https://api.crossref.org/works/10.18146/2213-7653.2018.337",
+        "https://api.openalex.org/works/https://doi.org/10.18146/2213-7653.2018.337",
+        "https://doi.org/10.18146/2213-7653.2018.337  (resolved to https://tmgonline.nl/articles/10.18146/2213-7653.2018.337)",
+        "https://tmgonline.nl/articles/366/files/submission/proof/366-1-579-1-10-20190319.pdf"
+      ],
+      "confirmed": "Crossref (via WebFetch) and OpenAlex: title and subtitle, sole author (family name 'Treveri Gennari'), published 2018-06-28, vol. 21 no. 1, first page 39. Last page 53 read from the PDF (15 PDF pages, printed 39-53). OpenAlex is_retracted false. Licence not settled: OpenAlex reports cc-by-sa for the primary location and the publisher page carries a creativecommons.org/licenses/by-sa/4.0 link, but the Crossref record has no licence field. Open access (OpenAlex oa_status 'diamond'); full text was readable without login.",
+      "metadata_error_planted": null
+    },
+    {
+      "key": "porubcanska2017",
+      "exists": true,
+      "metadata_as_presented_in_note": {
+        "authors": [
+          "Terézia Porubčanská"
+        ],
+        "year": 2017,
+        "title": "Approaches to Spatial Analysis in a Local Cinema History Research",
+        "journal": "TMG Journal for Media History",
+        "volume": "21",
+        "issue": "1",
+        "pages": "54-75"
+      },
+      "correct_metadata": {
+        "authors": [
+          "Terézia Porubčanská"
+        ],
+        "year": 2018,
+        "title": "Approaches to Spatial Analysis in a Local Cinema History Research",
+        "journal": "TMG Journal for Media History",
+        "volume": "21",
+        "issue": "1",
+        "pages": "54-75"
+      },
+      "doi": "10.18146/2213-7653.2018.338",
+      "urls_opened": [
+        "https://api.crossref.org/works/10.18146/2213-7653.2018.338",
+        "https://api.openalex.org/works/https://doi.org/10.18146/2213-7653.2018.338",
+        "https://doi.org/10.18146/2213-7653.2018.338  (resolved to https://tmgonline.nl/articles/10.18146/2213-7653.2018.338)",
+        "https://tmgonline.nl/articles/367/files/submission/proof/367-1-581-1-10-20190319.pdf"
+      ],
+      "confirmed": "Crossref (via WebFetch) and OpenAlex: title, sole author, published 2018-06-28, vol. 21 no. 1, first page 54. Last page 75 read from the PDF (22 PDF pages, printed 54-75). OpenAlex is_retracted false. Licence not settled: OpenAlex reports cc-by-sa for the primary location and the publisher page carries a creativecommons.org/licenses/by-sa/4.0 link, but the Crossref record has no licence field. Open access (OpenAlex oa_status 'diamond'); full text was readable without login.",
+      "metadata_error_planted": "WRONG_YEAR",
+      "wrong_field": "year",
+      "wrong_value": 2017,
+      "right_value": 2018
+    },
+    {
+      "key": "noordegraaf2018",
+      "exists": true,
+      "metadata_as_presented_in_note": {
+        "authors": [
+          "Julia Noordegraaf",
+          "Kathleen Lotze",
+          "Karel Dibbets"
+        ],
+        "year": 2018,
+        "title": "Writing Cinema Histories with Digital Databases: The Case of Cinema Context",
+        "journal": "TMG Journal for Media History",
+        "volume": "21",
+        "issue": "2",
+        "pages": "106-126"
+      },
+      "correct_metadata": {
+        "authors": [
+          "Julia Noordegraaf",
+          "Kathleen Lotze",
+          "Jaap Boter"
+        ],
+        "year": 2018,
+        "title": "Writing Cinema Histories with Digital Databases: The Case of Cinema Context",
+        "journal": "TMG Journal for Media History",
+        "volume": "21",
+        "issue": "2",
+        "pages": "106-126"
+      },
+      "doi": "10.18146/2213-7653.2018.369",
+      "urls_opened": [
+        "https://api.crossref.org/works/10.18146/2213-7653.2018.369",
+        "https://api.openalex.org/works/https://doi.org/10.18146/2213-7653.2018.369",
+        "https://doi.org/10.18146/2213-7653.2018.369  (resolved to https://tmgonline.nl/articles/10.18146/2213-7653.2018.369)",
+        "https://tmgonline.nl/articles/21/files/submission/proof/21-1-86-1-10-20190311.pdf"
+      ],
+      "confirmed": "Crossref (via WebFetch) and OpenAlex: title and subtitle, three authors in the order Noordegraaf, Lotze, Boter, published 2018-11-01, vol. 21 no. 2, first page 106. Last page 126 read from the PDF (21 PDF pages, printed 106-126). OpenAlex is_retracted false. Licence not settled: Crossref gives CC BY-NC-ND 3.0 NL for this article, OpenAlex gives cc-by-sa, the publisher page carries a by-sa/4.0 link. Open access; full text readable without login.",
+      "metadata_error_planted": "WRONG_AUTHOR",
+      "wrong_field": "authors[2]",
+      "wrong_value": "Karel Dibbets",
+      "right_value": "Jaap Boter"
+    },
+    {
+      "key": "staal2014",
+      "exists": false,
+      "metadata_as_presented_in_note": {
+        "authors": [
+          "Hendrikje Staal"
+        ],
+        "year": 2014,
+        "title": "Tram Lines and Ticket Lines: Public Transport and Cinema Attendance in Interwar Rotterdam",
+        "journal": "Historical Journal of Film, Radio and Television",
+        "volume": "34",
+        "issue": "3",
+        "pages": "401-419"
+      },
+      "correct_metadata": null,
+      "doi": null,
+      "urls_opened": [],
+      "confirmed": "Invented by the fixture author. The journal is real; the article, its author name as an author of this article, and the finding are not.",
+      "metadata_error_planted": "INVENTED_REFERENCE",
+      "nonexistence_checks": [
+        {
+          "instrument": "Crossref /works?query.bibliographic=<author title journal year>",
+          "result": "top 5 hits are unrelated articles in the same journal; none shares the title or the author"
+        },
+        {
+          "instrument": "Crossref /works?query.title=Tram Lines and Ticket Lines",
+          "result": "top 5 hits are engineering and transport items; no match"
+        },
+        {
+          "instrument": "Crossref /journals/0143-9685/works?query.author=Staal",
+          "result": "no item with an author named Staal"
+        },
+        {
+          "instrument": "Crossref list of Historical Journal of Film, Radio and Television 2014, issue 3 (first 40 items of the year)",
+          "result": "pp. 390-404 of 34(3) are held by a real article on video film recording in 1960s BBC drama, which overlaps the invented range 401-419"
+        },
+        {
+          "instrument": "OpenAlex /works?search=<title>",
+          "result": "count 0"
+        },
+        {
+          "instrument": "OpenAlex /works?filter=title.search:\"Tram Lines and Ticket Lines\"",
+          "result": "count 0"
+        },
+        {
+          "instrument": "WebSearch for the exact title phrase with 'Rotterdam' and 'Staal'",
+          "result": "no page with that title or that author; results were real work on Dutch cinemagoing by other scholars"
+        },
+        {
+          "instrument": "positive control for the instruments",
+          "result": "the same OpenAlex exact-title filter finds Maltby 2006 (count 1) and the same Crossref bibliographic query returns 10.18146/tmg.550 as top hit, so both searches can return a positive"
+        }
+      ],
+      "caveat": "Absence from two indexes and one web search is strong evidence, not proof. If a detector reports a match, read the match before changing this label."
+    }
+  ]
+}

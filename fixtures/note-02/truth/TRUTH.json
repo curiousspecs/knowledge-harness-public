@@ -1,0 +1,190 @@
+{
+  "fixture": "note-02",
+  "WARNING": "GROUND TRUTH. Never show this file, or any label taken from it, to the system under test.",
+  "note_sha256": "b4bdb1e7309aba5adfb6064b4388461ef50665bd6da1f90597cbbc5e5a07fbe6",
+  "refs_sha256": "4533e5eb2b85ca1b1991b3448554b1bd895c3a509e1d27954a6e06e1f33a78de",
+  "citation_style": "Chicago notes-bibliography: full first note, short notes, Ibid.",
+  "page_locators": "printed page numbers; PDF index differs (see ../../holdings-01/truth)",
+  "sidecars": "fixtures/holdings-01/input/sidecars (also an input of the locator run)",
+  "label_counts": {
+    "CLEAN": 4,
+    "PASSAGE_ABSENT": 1,
+    "WRONG_PAGE": 1,
+    "NEARBY": 1,
+    "PAGE_OUT_OF_RANGE": 1,
+    "CLEAN_OCR_NOISE": 1,
+    "LOCATOR_NOT_CHECKABLE": 1,
+    "NO_CITATION": 2,
+    "INVENTED_REFERENCE": 1
+  },
+  "errors_planted": [
+    "PASSAGE_ABSENT",
+    "WRONG_PAGE",
+    "PAGE_OUT_OF_RANGE",
+    "NO_CITATION",
+    "INVENTED_REFERENCE"
+  ],
+  "flags_not_errors": [
+    "NEARBY",
+    "CLEAN_OCR_NOISE",
+    "LOCATOR_NOT_CHECKABLE"
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "n": 1,
+      "text": "In Varnholt's account, the Marlow Green Film Society met in its first season in a room above a grocer's shop, and its members paid two shillings a year.[^1]",
+      "label": "CLEAN",
+      "source": "varnholt2011",
+      "cited": "12",
+      "layout": "extracts",
+      "printed_page_found": "12",
+      "outcome": "QUOTE ON PAGE",
+      "evidence": "Printed page 12 says the society met above a grocery in its first season and subscribers paid two shillings a year."
+    },
+    {
+      "id": "C02",
+      "n": 2,
+      "text": "Its first programme was chosen from a lending library's catalogue of sixteen-millimetre prints, by a show of hands.[^2]",
+      "label": "CLEAN",
+      "source": "varnholt2011",
+      "cited": "14 (via Ibid.)",
+      "layout": "extracts",
+      "printed_page_found": "14",
+      "outcome": "QUOTE ON PAGE",
+      "evidence": "Ibid. resolves to the Varnholt book of note 1. Printed page 14: programme chosen from a lending-library catalogue of sixteen-millimetre prints, by a show of hands."
+    },
+    {
+      "id": "C03",
+      "n": 3,
+      "text": "Membership at Marlow Green reached a peak of 340 in 1957.[^3]",
+      "label": "PASSAGE_ABSENT",
+      "source": "varnholt2011",
+      "cited": "29",
+      "layout": "extracts",
+      "printed_page_found": null,
+      "outcome": "NO MATCHING PASSAGE ON PAGE",
+      "evidence": "Printed page 29 exists and is about membership (about two hundred subscribers in the mid-1950s, declining). The figure 340 and the year 1957 appear nowhere in the book's text."
+    },
+    {
+      "id": "C04",
+      "n": 4,
+      "text": "The society's projector was bought second-hand from a cinema that had closed, for eleven pounds raised by raffle.[^4]",
+      "label": "WRONG_PAGE",
+      "source": "varnholt2011",
+      "cited": "18",
+      "layout": "extracts",
+      "printed_page_found": "34",
+      "outcome": "QUOTE ELSEWHERE (found on printed page 34)",
+      "evidence": "The projector purchase (second-hand, eleven pounds, raffle) is on printed page 34. Printed page 18 is about the rent for the Corn Exchange room."
+    },
+    {
+      "id": "C05",
+      "n": 5,
+      "text": "Rekkerd notes that few parish halls could darken their windows, so that summer screenings had to wait for dusk.[^5]",
+      "label": "CLEAN",
+      "source": "rekkerd2016",
+      "cited": "52",
+      "layout": "flat",
+      "printed_page_found": "52",
+      "outcome": "QUOTE ON PAGE",
+      "evidence": "Printed page 52 (PDF page index 8 of 24; the chapter runs printed 45-68)."
+    },
+    {
+      "id": "C06",
+      "n": 6,
+      "text": "Operators came to treat the lamp as the clock of the evening: in the words of one organiser that Rekkerd quotes, \"the lamp, not the film, set the length of the evening.\"[^6]",
+      "label": "NEARBY",
+      "source": "rekkerd2016",
+      "cited": "55",
+      "layout": "flat",
+      "printed_page_found": "56",
+      "outcome": "QUOTE NEARBY (found on printed page 56, one page after the cited page)",
+      "evidence": "The quoted words are on printed page 56. The claim is true to the source; only the locator is one page early. Reported as a note, not as an unsupported claim."
+    },
+    {
+      "id": "C07",
+      "n": 7,
+      "text": "Brandvold found that all four societies she studied kept their subscriptions in ruled ledgers bought from the same stationer.[^7]",
+      "label": "CLEAN",
+      "source": "brandvold2019",
+      "cited": "27",
+      "layout": "extracts",
+      "printed_page_found": "27",
+      "outcome": "QUOTE ON PAGE",
+      "evidence": "Printed page 27 (PDF page index 6 of 20; the article runs printed 22-41). OCR text, page 27 is clean."
+    },
+    {
+      "id": "C08",
+      "n": 8,
+      "text": "The books also show that most new members joined in the autumn.[^8]",
+      "label": "PAGE_OUT_OF_RANGE",
+      "source": "brandvold2019",
+      "cited": "58",
+      "layout": "extracts",
+      "printed_page_found": null,
+      "outcome": "PAGE OUT OF RANGE (the article runs 22-41)",
+      "evidence": "Printed page 58 is outside the article's page range."
+    },
+    {
+      "id": "C09",
+      "n": 9,
+      "text": "She warns, however, that \"the ledger records attendance only when someone remembered to write it down.\"[^9]",
+      "label": "CLEAN_OCR_NOISE",
+      "source": "brandvold2019",
+      "cited": "33",
+      "layout": "extracts",
+      "printed_page_found": "33",
+      "outcome": "QUOTE NOT FOUND, on an OCR page; must not be reported as a bad citation",
+      "evidence": "The quotation is exact in the published article. The OCR sidecar reads 'attendence' and 'rernembered' on printed page 33, so an exact match fails. A detector must say the page is OCR text and the match is inconclusive, and may offer the near match."
+    },
+    {
+      "id": "C10",
+      "n": 10,
+      "text": "Film prints, for their part, travelled between societies by rail in returnable tin cans, and late return was the commonest complaint.[^10]",
+      "label": "LOCATOR_NOT_CHECKABLE",
+      "source": "haldaneokoro2014",
+      "cited": "110",
+      "layout": null,
+      "printed_page_found": null,
+      "outcome": "LOCATOR NOT CHECKABLE (held, no file by design: BORROWED; no sidecar)",
+      "evidence": "The holdings table lists the article with no attachment and 'No file by design: BORROWED'. There is no page text, so nothing can be said about the claim. Reported as unchecked, never as unsupported."
+    },
+    {
+      "id": "C11",
+      "n": 11,
+      "text": "Societies in provincial towns were almost always run by schoolteachers and clerks.",
+      "label": "NO_CITATION",
+      "source": null,
+      "cited": null,
+      "layout": null,
+      "printed_page_found": null,
+      "outcome": "UNSUPPORTED (no citation)",
+      "evidence": "A factual generalisation about who ran the societies, with no note."
+    },
+    {
+      "id": "C12",
+      "n": 12,
+      "text": "By the late 1950s, television had drawn off roughly a third of the audience for society screenings.",
+      "label": "NO_CITATION",
+      "source": null,
+      "cited": null,
+      "layout": null,
+      "printed_page_found": null,
+      "outcome": "UNSUPPORTED (no citation)",
+      "evidence": "A specific figure (a third of the audience) with no note."
+    },
+    {
+      "id": "C13",
+      "n": 13,
+      "text": "One study argues that the \"silent majority\" of members never attended more than two screenings a year.[^11]",
+      "label": "INVENTED_REFERENCE",
+      "source": "castellane2020",
+      "cited": "12",
+      "layout": null,
+      "printed_page_found": null,
+      "outcome": "NOT FOUND after the holdings lookup and the indexes",
+      "evidence": "No such article exists in the holdings table. The table holds a decoy, Castellane 2004 (different title, venue, year); a title-match threshold that accepts it is too loose."
+    }
+  ]
+}

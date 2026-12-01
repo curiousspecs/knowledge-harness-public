@@ -1,0 +1,111 @@
+{
+  "blank": {
+    "first_break": {
+      "kind": "blank-line",
+      "line": 3
+    },
+    "ok": false,
+    "records": 2
+  },
+  "bom": {
+    "first_break": {
+      "kind": "malformed",
+      "line": 1
+    },
+    "ok": false,
+    "records": 0
+  },
+  "clean": {
+    "first_break": null,
+    "ok": true,
+    "records": 4
+  },
+  "crlf": {
+    "first_break": {
+      "kind": "carriage-return",
+      "line": 1
+    },
+    "ok": false,
+    "records": 0
+  },
+  "deleted": {
+    "first_break": {
+      "kind": "chain",
+      "line": 3
+    },
+    "ok": false,
+    "records": 2
+  },
+  "edited": {
+    "first_break": {
+      "kind": "seal",
+      "line": 2
+    },
+    "ok": false,
+    "records": 1
+  },
+  "latin1": {
+    "first_break": {
+      "kind": "encoding",
+      "line": 2
+    },
+    "ok": false,
+    "records": 1
+  },
+  "nbsp": {
+    "first_break": {
+      "kind": "seal",
+      "line": 2
+    },
+    "ok": false,
+    "records": 1
+  },
+  "renumbered": {
+    "first_break": {
+      "kind": "sequence",
+      "line": 2
+    },
+    "ok": false,
+    "records": 1
+  },
+  "reordered": {
+    "first_break": {
+      "kind": "chain",
+      "line": 2
+    },
+    "ok": false,
+    "records": 1
+  },
+  "resealed": {
+    "first_break": {
+      "kind": "chain",
+      "line": 3
+    },
+    "ok": false,
+    "records": 2
+  },
+  "rewritten": {
+    "first_break": {
+      "kind": "anchor",
+      "line": 4
+    },
+    "ok": false,
+    "records": 4
+  },
+  "torn": {
+    "first_break": {
+      "kind": "torn-tail",
+      "line": 4
+    },
+    "ok": false,
+    "records": 3
+  },
+  "truncated": {
+    "first_break": {
+      "kind": "anchor",
+      "line": 2
+    },
+    "ok": false,
+    "records": 2
+  }
+}

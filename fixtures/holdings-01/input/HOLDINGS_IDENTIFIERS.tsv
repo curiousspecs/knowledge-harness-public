@@ -1,0 +1,16 @@
+# HOLDINGS_IDENTIFIERS (synthetic snapshot for fixtures/holdings-01; every row is invented)
+# built: 2026-11-15T09:00:00-05:00
+# last-modified-version: 4821
+key	itemType	title	creators	date	DOI	ISBN	arXiv	url	title_normalised	collections	attachments	extra
+K3WQ7R2T	book	The Basement Screen: Film Societies in Provincial Towns	Varnholt, Ilse	2011					the basement screen film societies in provincial towns	Provincial film societies	Sources/indexed/Provincial film societies/Varnholt - 2011 - The Basement Screen.pdf	
+M8DF4N6B	bookSection	Projector Lamps and Parish Halls	Rekkerd, Tomasz; Brandvold, Odile (editor)	2016					projector lamps and parish halls	Provincial film societies	Sources/indexed/Provincial film societies/Rekkerd - 2016 - Projector Lamps and Parish Halls.pdf	
+P2HX9C5V	journalArticle	Counting Members: Subscription Books of Four Film Societies	Brandvold, Odile	2019	10.99999/jpss.2019.8.1.22				counting members subscription books of four film societies	Provincial film societies	Sources/indexed/Provincial film societies/Brandvold - 2019 - Counting Members [10.99999_jpss.2019.8.1.22].pdf	
+R5TJ3W8E	journalArticle	Reels in the Post: Circulation of Society Prints by Rail	Haldane-Okoro, Priya	2014	10.99999/jpss.2014.3.2.101				reels in the post circulation of society prints by rail	Provincial film societies		No file by design: BORROWED
+T6LB2K9A	journalArticle	Silent Screens in Provincial Weeklies	Castellane, Dov	2004	10.99999/lpr.2004.12.3.30				silent screens in provincial weeklies	Provincial film societies	Sources/indexed/Provincial film societies/Castellane - 2004 - Silent Screens in Provincial Weeklies.pdf	
+V4NC8Q3F	journalArticle	Basement Screens in Memory	Varnholt, Ilse	2008	10.99999/lpr.2008.16.1.7				basement screens in memory	Provincial film societies	Sources/indexed/Provincial film societies/Varnholt - 2008 - Basement Screens in Memory.pdf	
+W9ZD5H4G	book	Small Gauge, Large Claims: Essays on Amateur Exhibition	Brandvold, Odile (editor)	2016					small gauge large claims essays on amateur exhibition	Provincial film societies		
+X2MR7J6S	journalArticle	Counting Members: A Note on Parish Rolls	Pelham, Joss	2021	10.99999/pr.2021.4.2.88				counting members a note on parish rolls	Parish records	Sources/indexed/Provincial film societies/Pelham - 2021 - Counting Members.pdf	
+Y7KP3D2N	journalArticle	Lamp Life: Carbon Arcs in Village Halls	Okoro, Chidi	2012	10.99999/hte.2012.5.1.14				lamp life carbon arcs in village halls	Exhibition technology		
+Z3FH6B8T	book	Ferry Timetables of the Eastern Estuary	Quillfeather, Anselm	1998					ferry timetables of the eastern estuary	Transport		
+B5CN9L4W	journalArticle	The Weather in Provincial Diaries	Sundqvist, Marta	2015	10.99999/ml.2015.2.1.3				the weather in provincial diaries	Climate history		
+D8GT2P7Y	webpage	Society minute books: a finding aid	Marlow Green Record Office	2017				https://records.example.org/marlow-green/finding-aid	society minute books a finding aid	Provincial film societies		

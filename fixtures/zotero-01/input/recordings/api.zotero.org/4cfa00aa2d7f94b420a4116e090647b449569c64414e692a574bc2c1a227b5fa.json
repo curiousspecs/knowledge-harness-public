@@ -1,0 +1,14 @@
+{
+ "url": "https://api.zotero.org/groups/20/items/GSITPM7R",
+ "status": 200,
+ "headers": {
+  "content-type": "application/json",
+  "last-modified-version": "1"
+ },
+ "recorded_at": "2026-11-22T07:37:36.217023+00:00",
+ "redacted": [
+  "abstractNote",
+  "createdByUser"
+ ],
+ "body": "{\n \"key\": \"GSITPM7R\",\n \"version\": 1,\n \"library\": {\n  \"type\": \"group\",\n  \"id\": 20,\n  \"name\": \"test\",\n  \"links\": {\n   \"alternate\": {\n    \"href\": \"https://www.zotero.org/groups/test\",\n    \"type\": \"text/html\"\n   }\n  }\n },\n \"links\": {\n  \"self\": {\n   \"href\": \"https://api.zotero.org/groups/20/items/GSITPM7R\",\n   \"type\": \"application/json\"\n  },\n  \"alternate\": {\n   \"href\": \"https://www.zotero.org/groups/test/items/GSITPM7R\",\n   \"type\": \"text/html\"\n  }\n },\n \"meta\": {\n  \"creatorSummary\": \"Owens\",\n  \"parsedDate\": \"2008-10-29\",\n  \"numChildren\": 1\n },\n \"data\": {\n  \"key\": \"GSITPM7R\",\n  \"version\": 1,\n  \"itemType\": \"bookSection\",\n  \"title\": \"Zotero: The Next-Generation Research Tool\",\n  \"creators\": [\n   {\n    \"creatorType\": \"author\",\n    \"firstName\": \"Trevor\",\n    \"lastName\": \"Owens\"\n   }\n  ],\n  \"bookTitle\": \"Official Statement\",\n  \"series\": \"\",\n  \"seriesNumber\": \"\",\n  \"volume\": \"\",\n  \"numberOfVolumes\": \"\",\n  \"edition\": \"\",\n  \"date\": \"2008-10-29\",\n  \"publisher\": \"\",\n  \"place\": \"\",\n  \"originalDate\": \"\",\n  \"originalPublisher\": \"\",\n  \"originalPlace\": \"\",\n  \"format\": \"\",\n  \"pages\": \"\",\n  \"ISBN\": \"\",\n  \"DOI\": \"\",\n  \"citationKey\": \"\",\n  \"url\": \"http://www.zotero.org/blog/offical-statement/\",\n  \"accessDate\": \"2009-05-14T23:29:19Z\",\n  \"ISSN\": \"\",\n  \"archive\": \"\",\n  \"archiveLocation\": \"\",\n  \"shortTitle\": \"Zotero\",\n  \"language\": \"\",\n  \"libraryCatalog\": \"\",\n  \"callNumber\": \"\",\n  \"rights\": \"\",\n  \"extra\": \"\",\n  \"tags\": [],\n  \"collections\": [],\n  \"relations\": {},\n  \"dateAdded\": \"2009-05-14T23:29:37Z\",\n  \"dateModified\": \"2009-05-14T23:29:37Z\"\n }\n}"
+}

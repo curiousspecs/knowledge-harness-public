@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/calendar/v3/calendars/primary/events/evtgone1",
+    "query": {}
+  },
+  "response": {
+    "status": 410,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "error": {
+        "code": 410,
+        "message": "Resource has been deleted",
+        "errors": [
+          {
+            "message": "Resource has been deleted",
+            "domain": "global",
+            "reason": "deleted"
+          }
+        ],
+        "status": "DELETED"
+      }
+    }
+  }
+}

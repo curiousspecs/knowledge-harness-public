@@ -1,0 +1,8 @@
+{
+  "fixture": "index-01",
+  "note": "Labels for the retraction plants in input/retraction.bib. Ground truth: never show to the system under test.",
+  "retracted_papers": ["lancet1998"],
+  "retraction_notices_cited_as_papers": ["lancet2010notice"],
+  "probe_doi": "10.1038/nature12373",
+  "recordings": "input/recordings/: one file per request the check makes for fixtures note-01, note-02 and index-01/input/retraction.bib, plus the known-item probes; recorded once, replayed by every test"
+}

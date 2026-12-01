@@ -1,0 +1,310 @@
+{
+  "fixture": "spans-01",
+  "WARNING": "GROUND TRUTH. Never show this file, or any label taken from it, to the system under test.",
+  "doc": "input/doc.md",
+  "doc_sha256": "e68e0012907b0b6550264e711d565794f021553ec4b9e78943e00192dfef9895",
+  "offsets": "UTF-8 bytes and Unicode characters, 0-based, end exclusive",
+  "span_counts": {
+    "citation": 4,
+    "code": 3,
+    "front_matter": 1,
+    "link": 4,
+    "maths": 2,
+    "quotation": 3,
+    "table": 1
+  },
+  "spans": [
+    {
+      "id": "S01",
+      "kind": "front_matter",
+      "srs_type": "front_matter",
+      "protected": true,
+      "start_char": 0,
+      "end_char": 133,
+      "start_byte": 0,
+      "end_byte": 133,
+      "line": 1,
+      "text": "---\ntitle: \"A Synthetic Document for Protected Spans\"\nauthor: \"A. Fixture\"\ndate: 2026-11-16\ntags: [fixture, spans, \"delve into\"]\n---\n"
+    },
+    {
+      "id": "S02",
+      "kind": "link",
+      "srs_type": "link",
+      "protected": true,
+      "start_char": 310,
+      "end_char": 377,
+      "start_byte": 310,
+      "end_byte": 377,
+      "line": 10,
+      "text": "[the survey page](https://survey.example.org/small-gauge?ref=a&b=2)"
+    },
+    {
+      "id": "S03",
+      "kind": "citation",
+      "srs_type": "citation",
+      "protected": true,
+      "start_char": 434,
+      "end_char": 453,
+      "start_byte": 434,
+      "end_byte": 453,
+      "line": 10,
+      "text": "(Varnholt 2011, 12)"
+    },
+    {
+      "id": "S04",
+      "kind": "quotation",
+      "srs_type": "quotation",
+      "protected": true,
+      "start_char": 549,
+      "end_char": 656,
+      "start_byte": 549,
+      "end_byte": 660,
+      "line": 12,
+      "text": "“We set out to delve into every minute book in the county, and we found a rich tapestry of small quarrels.”"
+    },
+    {
+      "id": "S05",
+      "kind": "quotation",
+      "srs_type": "quotation",
+      "protected": true,
+      "start_char": 703,
+      "end_char": 743,
+      "start_byte": 707,
+      "end_byte": 747,
+      "line": 12,
+      "text": "\"the lamp set the length of the evening\""
+    },
+    {
+      "id": "S06",
+      "kind": "quotation",
+      "srs_type": "quotation",
+      "protected": true,
+      "start_char": 767,
+      "end_char": 854,
+      "start_byte": 771,
+      "end_byte": 858,
+      "line": 14,
+      "text": "> The committee voted to hire the room for the winter.\n> It did not vote on the films.\n"
+    },
+    {
+      "id": "S07",
+      "kind": "code_inline",
+      "srs_type": "code",
+      "protected": true,
+      "start_char": 878,
+      "end_char": 894,
+      "start_byte": 882,
+      "end_byte": 898,
+      "line": 17,
+      "text": "`kh check --all`"
+    },
+    {
+      "id": "S08",
+      "kind": "code_inline",
+      "srs_type": "code",
+      "protected": true,
+      "start_char": 937,
+      "end_char": 961,
+      "start_byte": 941,
+      "end_byte": 966,
+      "line": 17,
+      "text": "`` kh open `dir` name ``"
+    },
+    {
+      "id": "S09",
+      "kind": "code_block",
+      "srs_type": "code",
+      "protected": true,
+      "start_char": 1023,
+      "end_char": 1164,
+      "start_byte": 1028,
+      "end_byte": 1169,
+      "line": 19,
+      "text": "```python\n# We delve into the tapestry here; this comment is code.\ndef total(prices):\n    return sum(prices)  # \"quoted\" and [linked](x)\n```\n"
+    },
+    {
+      "id": "S10",
+      "kind": "link",
+      "srs_type": "link",
+      "protected": true,
+      "start_char": 1194,
+      "end_char": 1215,
+      "start_byte": 1199,
+      "end_byte": 1220,
+      "line": 25,
+      "text": "[the finding aid][fa]"
+    },
+    {
+      "id": "S11",
+      "kind": "link",
+      "srs_type": "link",
+      "protected": true,
+      "start_char": 1247,
+      "end_char": 1288,
+      "start_byte": 1252,
+      "end_byte": 1293,
+      "line": 25,
+      "text": "<https://records.example.org/finding-aid>"
+    },
+    {
+      "id": "S12",
+      "kind": "link",
+      "srs_type": "link",
+      "protected": true,
+      "start_char": 1332,
+      "end_char": 1392,
+      "start_byte": 1337,
+      "end_byte": 1397,
+      "line": 27,
+      "text": "[fa]: https://records.example.org/finding-aid \"Finding aid\"\n"
+    },
+    {
+      "id": "S13",
+      "kind": "citation",
+      "srs_type": "citation",
+      "protected": true,
+      "start_char": 1427,
+      "end_char": 1431,
+      "start_byte": 1432,
+      "end_byte": 1436,
+      "line": 29,
+      "text": "[^1]"
+    },
+    {
+      "id": "S14",
+      "kind": "citation",
+      "srs_type": "citation",
+      "protected": true,
+      "start_char": 1476,
+      "end_char": 1514,
+      "start_byte": 1481,
+      "end_byte": 1519,
+      "line": 29,
+      "text": "(Rekkerd 2016, 52; Brandvold 2019, 27)"
+    },
+    {
+      "id": "S15",
+      "kind": "citation",
+      "srs_type": "citation",
+      "protected": true,
+      "start_char": 1517,
+      "end_char": 1603,
+      "start_byte": 1522,
+      "end_byte": 1608,
+      "line": 31,
+      "text": "[^1]: Ilse Varnholt, *The Basement Screen* (Marlow Green: Fennimore Press, 2011), 12.\n"
+    },
+    {
+      "id": "S16",
+      "kind": "math",
+      "srs_type": "maths",
+      "protected": false,
+      "start_char": 1801,
+      "end_char": 1818,
+      "start_byte": 1806,
+      "end_byte": 1823,
+      "line": 35,
+      "text": "$a^2 + b^2 = c^2$"
+    },
+    {
+      "id": "S17",
+      "kind": "math",
+      "srs_type": "maths",
+      "protected": false,
+      "start_char": 1849,
+      "end_char": 1891,
+      "start_byte": 1854,
+      "end_byte": 1896,
+      "line": 37,
+      "text": "$$\n\\sum_{i=1}^{n} i = \\frac{n(n+1)}{2}\n$$\n"
+    },
+    {
+      "id": "S18",
+      "kind": "table",
+      "srs_type": "table",
+      "protected": false,
+      "start_char": 1937,
+      "end_char": 2049,
+      "start_byte": 1942,
+      "end_byte": 2054,
+      "line": 43,
+      "text": "| Society | Founded | Members |\n| :-- | --: | --: |\n| Marlow Green | 1934 | 200 |\n| Harlow-on-Sea | 1946 | 90 |\n"
+    }
+  ],
+  "plain_prose_tells": [
+    {
+      "phrase": "delve into",
+      "start_char": 201,
+      "inside_span": null
+    },
+    {
+      "phrase": "rich tapestry",
+      "start_char": 216,
+      "inside_span": null
+    },
+    {
+      "phrase": "It is important to note",
+      "start_char": 257,
+      "inside_span": null
+    },
+    {
+      "phrase": "in conclusion",
+      "start_char": 470,
+      "inside_span": null
+    },
+    {
+      "phrase": "testament to",
+      "start_char": 490,
+      "inside_span": null
+    },
+    {
+      "phrase": "Navigating the complexities",
+      "start_char": 963,
+      "inside_span": null
+    }
+  ],
+  "tells_inside_protected_spans": [
+    {
+      "phrase": "delve into",
+      "start_char": 116,
+      "inside_span": "S01"
+    },
+    {
+      "phrase": "delve into",
+      "start_char": 564,
+      "inside_span": "S04"
+    },
+    {
+      "phrase": "delve into",
+      "start_char": 1038,
+      "inside_span": "S09"
+    },
+    {
+      "phrase": "rich tapestry",
+      "start_char": 623,
+      "inside_span": "S04"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "$5 and $10",
+      "start_char": 1641,
+      "must_not_be_reported_as": "any span"
+    },
+    {
+      "text": "(2 of 3)",
+      "start_char": 1720,
+      "must_not_be_reported_as": "any span"
+    },
+    {
+      "text": "(1990s)",
+      "start_char": 1732,
+      "must_not_be_reported_as": "any span"
+    },
+    {
+      "text": "[sic]",
+      "start_char": 1763,
+      "must_not_be_reported_as": "any span"
+    }
+  ]
+}
